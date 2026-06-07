@@ -1,0 +1,1831 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="ALESTAR"/>
+<title>ALESTAR Resell</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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"/>
+<link rel="icon" href="data:image/png;base64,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"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800;900&family=DM+Sans:wght@400;500;600&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gold:#C9A84C;--gold2:#f0d080;
+  --z50:#fafafa;--z100:#f4f4f5;--z200:#e4e4e7;--z400:#a1a1aa;--z500:#71717a;--z700:#3f3f46;
+  --green:#4ade80;--red:#f87171;--blue:#60a5fa;--purple:#c084fc;--orange:#fb923c;
+}
+html,body{height:100%;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;background:#030305;color:#fff;display:flex;flex-direction:column}
+
+/* AURORA BG */
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.aurora{position:absolute;border-radius:50%;filter:blur(120px);animation:aur ease-in-out infinite}
+.a1{width:700px;height:500px;background:radial-gradient(ellipse,#C9A84C1a,transparent 70%);top:-150px;left:-150px;animation-duration:20s;animation-delay:0s}
+.a2{width:600px;height:400px;background:radial-gradient(ellipse,#4f46e514,transparent 70%);bottom:-100px;right:-100px;animation-duration:25s;animation-delay:-10s}
+.a3{width:400px;height:300px;background:radial-gradient(ellipse,#06b6d40d,transparent 70%);top:35%;left:25%;animation-duration:18s;animation-delay:-5s}
+@keyframes aur{0%,100%{opacity:.6;transform:translate(0,0) scale(1)}50%{opacity:1;transform:translate(30px,-25px) scale(1.08)}}
+.grid-ov{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(201,168,76,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,.025) 1px,transparent 1px);
+  background-size:60px 60px}
+.particle{position:absolute;width:2px;height:2px;background:#C9A84C;border-radius:50%;animation:twinkle ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(0)}50%{opacity:.7;transform:scale(1)}}
+
+/* LAYOUT */
+.app{position:relative;z-index:1;display:flex;flex-direction:column;height:100vh}
+.app-header{padding:14px 18px 8px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.brand{font-family:'Syne',sans-serif;font-weight:900;font-size:18px}
+.main-content{flex:1;overflow-y:auto;padding:8px 14px 90px;-webkit-overflow-scrolling:touch}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:rgba(3,3,5,.92);backdrop-filter:blur(20px);border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-around;padding:10px 4px 16px;z-index:100}
+.nav-btn{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:600;padding:6px 10px;border-radius:14px;border:none;background:none;cursor:pointer;color:rgba(255,255,255,.35);transition:all .2s;font-family:'DM Sans',sans-serif}
+.nav-btn.active{color:var(--gold);background:rgba(201,168,76,.12)}
+.nav-btn svg{width:20px;height:20px}
+
+/* GLASS */
+.glass{background:rgba(255,255,255,.05);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.1);border-radius:22px}
+.glass-gold{background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.2);border-radius:22px}
+
+/* TYPOGRAPHY */
+.page-title{font-family:'Syne',sans-serif;font-weight:900;font-size:clamp(24px,7vw,38px);margin-bottom:18px;background:linear-gradient(135deg,#fff 0%,var(--gold2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.section-title{font-family:'Syne',sans-serif;font-weight:800;font-size:13px;margin-bottom:12px;color:rgba(255,255,255,.85)}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--gold),#8a5a10);border-radius:26px;padding:22px;margin-bottom:14px;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;top:-50px;right:-50px;width:180px;height:180px;background:rgba(255,255,255,.08);border-radius:50%}
+.hero-label{font-size:11px;opacity:.75;margin-bottom:5px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+.hero-value{font-family:'Syne',sans-serif;font-size:40px;font-weight:900;color:#fff;position:relative;z-index:1}
+
+/* STAT CARDS */
+.stat{padding:14px;border-radius:18px}
+.stat-label{font-size:10px;color:rgba(255,255,255,.45);font-weight:500;margin-bottom:5px;text-transform:uppercase;letter-spacing:.5px}
+.stat-value{font-family:'Syne',sans-serif;font-weight:800;font-size:19px;color:#fff}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px}
+.mb4{margin-bottom:14px}
+.mb6{margin-bottom:18px}
+
+/* BADGES */
+.badge{display:inline-flex;align-items:center;gap:3px;padding:3px 9px;border-radius:50px;font-size:10px;font-weight:700;white-space:nowrap}
+.b-transit{background:#dbeafe;color:#1d4ed8}
+.b-recu{background:#f3e8ff;color:#7e22ce}
+.b-envoye{background:#ffedd5;color:#c2410c}
+.b-attente{background:#fef9c3;color:#854d0e}
+.b-paye{background:#dcfce7;color:#15803d}
+
+/* ROWS */
+.row{display:flex;justify-content:space-between;align-items:flex-start;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.055)}
+.row:last-child{border-bottom:none}
+.row-name{font-weight:700;font-size:13px;font-family:'Syne',sans-serif;color:#fff;margin-bottom:3px}
+.row-meta{font-size:10px;color:rgba(255,255,255,.35);margin-top:2px}
+.row-price{font-family:'Syne',sans-serif;font-weight:900;font-size:16px;color:var(--gold)}
+.sale-info{font-size:10px;color:rgba(255,255,255,.45);margin-top:5px}
+.sale-info span{display:block;margin-top:1px}
+
+/* FORM */
+.input{width:100%;border:1.5px solid rgba(255,255,255,.12);border-radius:14px;padding:13px 15px;font-size:14px;font-family:'DM Sans',sans-serif;background:rgba(255,255,255,.05);color:#fff;outline:none;transition:border-color .2s;-webkit-appearance:none}
+.input::placeholder{color:rgba(255,255,255,.25)}
+.input:focus{border-color:var(--gold)}
+.input option{background:#111;color:#fff}
+.btn{width:100%;background:linear-gradient(135deg,var(--gold),#8a5a10);color:#fff;border:none;border-radius:14px;padding:15px;font-size:14px;font-weight:700;font-family:'Syne',sans-serif;cursor:pointer;transition:opacity .15s}
+.btn:active{opacity:.8}
+.btn-cancel{width:100%;background:rgba(255,255,255,.08);color:rgba(255,255,255,.7);border:none;border-radius:14px;padding:15px;font-size:14px;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif}
+.btn-sm{background:rgba(255,255,255,.07);border:none;color:rgba(255,255,255,.55);border-radius:10px;padding:7px 10px;font-size:13px;cursor:pointer;transition:all .15s}
+.btn-red{background:rgba(248,113,113,.12);border:none;color:#f87171;border-radius:10px;padding:7px 10px;font-size:13px;cursor:pointer}
+.sy>*+*{margin-top:11px}
+
+/* TOGGLE */
+.tog-grp{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:14px}
+.tog-btn{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);border-radius:16px;padding:11px;font-family:'Syne',sans-serif;font-weight:700;font-size:11px;cursor:pointer;text-align:center;color:rgba(255,255,255,.5);transition:all .2s}
+.tog-btn.active{background:rgba(201,168,76,.18);border-color:var(--gold);color:var(--gold)}
+
+/* MORE MENU */
+.more-item{display:flex;align-items:center;gap:10px;background:rgba(10,10,15,.97);border:1px solid rgba(255,255,255,.12);color:#fff;border-radius:14px;padding:12px 18px;font-family:'Syne',sans-serif;font-weight:700;font-size:13px;cursor:pointer;backdrop-filter:blur(20px);box-shadow:0 8px 32px rgba(0,0,0,.5);animation:popIn .18s ease;white-space:nowrap}
+@keyframes popIn{from{transform:scale(.85) translateY(8px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}
+
+/* REPORTS */
+.report-row{border-radius:16px;padding:13px 15px;display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}
+.report-month{font-family:'Syne',sans-serif;font-weight:800;font-size:14px;color:#fff}
+.report-stats{display:flex;gap:9px;font-size:10px;color:rgba(255,255,255,.45);margin-top:3px;flex-wrap:wrap}
+.btn-pdf{background:rgba(201,168,76,.18);color:var(--gold);border:1px solid rgba(201,168,76,.35);border-radius:11px;padding:9px 14px;font-size:11px;font-weight:700;cursor:pointer;white-space:nowrap}
+
+/* CHART */
+.chart-bar-wrap{display:flex;align-items:flex-end;gap:4px;height:100px;padding:0 4px}
+.chart-bar{flex:1;border-radius:6px 6px 0 0;min-height:4px;transition:height .5s ease;cursor:pointer;position:relative}
+.chart-label{font-size:8px;color:rgba(255,255,255,.3);text-align:center;margin-top:4px}
+
+/* PROGRESS BAR */
+.prog-track{background:rgba(255,255,255,.07);border-radius:50px;height:9px;overflow:hidden;margin-top:7px}
+.prog-fill{height:100%;border-radius:50px;transition:width .6s ease}
+
+/* SEARCH */
+.search-wrap{position:relative;margin-bottom:12px}
+.search-input{padding-left:38px!important}
+.search-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:rgba(255,255,255,.3);pointer-events:none}
+
+/* TOAST */
+.confirm-overlay{position:fixed;inset:0;z-index:9998;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px}
+.confirm-box{background:#111318;border:1px solid rgba(255,255,255,.15);border-radius:24px;padding:24px;max-width:320px;width:100%;text-align:center}
+.confirm-msg{font-size:15px;color:#fff;line-height:1.5;margin-bottom:20px;font-weight:500}
+.confirm-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.confirm-yes{background:var(--red);color:#fff;border:none;border-radius:14px;padding:14px;font-size:14px;font-weight:700;cursor:pointer;font-family:'Syne',sans-serif}
+.confirm-no{background:rgba(255,255,255,.08);color:rgba(255,255,255,.7);border:none;border-radius:14px;padding:14px;font-size:14px;font-weight:600;cursor:pointer}
+.toast{position:fixed;top:22px;left:50%;transform:translateX(-50%);background:rgba(201,168,76,.95);color:#000;padding:11px 22px;border-radius:50px;font-size:12px;font-weight:700;z-index:999;opacity:0;transition:opacity .3s;pointer-events:none;white-space:nowrap;box-shadow:0 4px 20px rgba(201,168,76,.35)}
+.toast.show{opacity:1}
+
+/* ANIM */
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.fade-in{animation:fadeIn .3s ease}
+</style>
+</head>
+<body>
+<div class="bg">
+  <div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div>
+  <div class="grid-ov"></div>
+  <div id="particles"></div>
+</div>
+<div class="app">
+  <div class="app-header">
+    <span class="brand" style="background:linear-gradient(135deg,#fff,var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent">&#11088; ALESTAR</span>
+    <span style="font-size:11px;color:rgba(255,255,255,.3);font-weight:600">Resell OS</span>
+  </div>
+  <main class="main-content fade-in" id="content"></main>
+  <nav class="bottom-nav">
+    <button class="nav-btn active" onclick="navigate('dashboard')" id="nav-dashboard">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Accueil
+    </button>
+    <button class="nav-btn" onclick="navigate('stock')" id="nav-stock">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>Stock
+    </button>
+    <button class="nav-btn" onclick="navigate('purchases')" id="nav-purchases">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>Achats
+    </button>
+    <button class="nav-btn" onclick="navigate('sales')" id="nav-sales">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>Ventes
+    </button>
+    <button class="nav-btn" onclick="toggleMore()" id="nav-more">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="5" cy="12" r="1.5" fill="currentColor"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><circle cx="19" cy="12" r="1.5" fill="currentColor"/></svg>Plus
+    </button>
+  </nav>
+  <div id="more-menu" style="position:fixed;bottom:80px;right:12px;z-index:200;display:none;flex-direction:column;gap:7px;align-items:flex-end">
+    <button onclick="navigate('rapports');toggleMore()" class="more-item" id="nav-rapports"><span>Rapports</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></button>
+    <button onclick="navigate('stats');toggleMore()" class="more-item" id="nav-stats"><span>Statistiques</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></button>
+    <button onclick="navigate('calcul');toggleMore()" class="more-item" id="nav-calcul"><span>Calculateur</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="16" y2="14"/></svg></button>
+    <button onclick="navigate('objectifs');toggleMore()" class="more-item" id="nav-objectifs"><span>Objectifs</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></button>
+    <button onclick="navigate('notes');toggleMore()" class="more-item" id="nav-notes"><span>Notes</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
+    <button onclick="navigate('conseils');toggleMore()" class="more-item" id="nav-conseils"><span>Conseils photos</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3"/><path d="M20.188 10.934l-1.688-2.921A2 2 0 0016.77 7H7.23a2 2 0 00-1.73 1.013L3.812 10.934A2 2 0 003 12v7a2 2 0 002 2h14a2 2 0 002-2v-7a2 2 0 00-.812-1.066z"/></svg></button>
+    <button onclick="resetAllData();toggleMore()" class="more-item" style="border-color:rgba(248,113,113,.3);color:#f87171"><span>Tout effacer</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg></button>
+  </div>
+  <div id="more-overlay" onclick="toggleMore()" style="position:fixed;inset:0;z-index:199;display:none;background:rgba(0,0,0,.5);backdrop-filter:blur(4px)"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const EUR = v => parseFloat(v||0).toFixed(2).replace('.',',')+'\u00a0\u20ac';
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+const STOCK_ST=[{val:'En transit',label:'\ud83d\ude9a En transit',cls:'b-transit'},{val:'Re\u00e7u',label:'\ud83d\udce6 Re\u00e7u',cls:'b-recu'}];
+const SALE_ST=[{val:'Envoy\u00e9',label:'\ud83d\udce4 Envoy\u00e9',cls:'b-envoye'},{val:'Paiement en attente',label:'\u23f3 En attente',cls:'b-attente'},{val:'Pay\u00e9',label:'\u2705 Pay\u00e9',cls:'b-paye'}];
+const IS_SOLD = s => ['Envoy\u00e9','Paiement en attente','Pay\u00e9','Vendu'].includes(s);
+const IS_PAID = s => ['Pay\u00e9','Vendu'].includes(s);
+const IS_STOCK = s => ['En transit','Re\u00e7u'].includes(s);
+
+function getBadge(status){
+  const all=[...STOCK_ST,...SALE_ST];
+  const s=all.find(x=>x.val===status);
+  if(s) return `<span class="badge ${s.cls}">${s.label}</span>`;
+  if(status==='Vendu') return `<span class="badge b-paye">\u2705 Pay\u00e9</span>`;
+  return `<span class="badge" style="background:rgba(255,255,255,.1);color:rgba(255,255,255,.5)">${esc(status)}</span>`;
+}
+
+let state={
+  products:[],activeTab:'dashboard',stockView:'stock',selectedYear:'2026',filterBrand:'',filterColor:'',filterType:'',filterSize:'',
+  editingId:null,editingType:null,conseilsSelected:null,
+  calculPlatform:'Vinted',calculBuy:'',calculSell:'',
+  objectifs:{},notes:[],stockSearch:'',salesSearch:''
+};
+const SK='alestar_v5';
+function loadState(){
+  try{
+    const s=localStorage.getItem(SK);
+    if(s){const p=JSON.parse(s);state={...state,...p};}
+    state.activeTab='dashboard';state.editingId=null;state.editingType=null;
+  }catch(e){}
+}
+function saveState(){try{localStorage.setItem(SK,JSON.stringify(state));}catch(e){}}
+loadState();
+
+// Stock par defaut — injecte UNE SEULE FOIS si localStorage vide
+if(!state.products||state.products.length===0){
+  state.products=[
+    {id:1,name:'Nike tech marron',buy:16.56,source:'Vinted',date:'2026-06-05',status:'En transit',brand:'Nike tech',color:'Marron',type:'Veste',size:'S',listingUrl:'https://www.vinted.fr/items/9097748920-hier-nike-tech-ancienne-generation'},
+    {id:2,name:'Chemise rayée Lacoste',buy:13.14,source:'Vinted',date:'2026-06-04',status:'En transit',brand:'Lacoste',color:'Rayé',type:'Chemise',size:'S',listingUrl:'https://www.vinted.fr/items/9081406600-chemise-raye-lacoste'},
+    {id:3,name:'Pull Tommy Hilfiger',buy:13.49,source:'Vinted',date:'2026-05-28',status:'En transit',brand:'Tommy Hilfiger',color:'Kaki',type:'Pull',size:'S',listingUrl:'https://www.vinted.fr/items/9028297113-maglione-tommy-hilfiger'},
+    {id:4,name:'Veste Carhartt',buy:40.63,source:'Vinted',date:'2026-06-28',status:'En transit',brand:'Carhartt',color:'Bleu',type:'Veste',size:'S',listingUrl:'https://www.vinted.fr/items/9028809746-veste-carhartt'},
+    {id:5,name:'Pull col roulé',buy:29.06,source:'Vinted',date:'2026-06-02',status:'Envoyé',brand:'Ralph Lauren',color:'Marine',type:'Pull',size:'',listingUrl:'',sell:33,sellPlatform:'Vinted',soldDate:'2026-06-02',margin:3.94},
+  ];
+  state.notes=[];
+  state.objectifs={};
+  saveState();
+}
+function showConfirm(msg, onYes){
+  const overlay=document.createElement('div');
+  overlay.className='confirm-overlay';
+  overlay.innerHTML=`<div class="confirm-box">
+    <p class="confirm-msg">${msg}</p>
+    <div class="confirm-btns">
+      <button class="confirm-no" id="conf-no">Annuler</button>
+      <button class="confirm-yes" id="conf-yes">Supprimer</button>
+    </div>
+  </div>`;
+  document.body.appendChild(overlay);
+  document.getElementById('conf-no').onclick=()=>overlay.remove();
+  document.getElementById('conf-yes').onclick=()=>{overlay.remove();onYes();};
+}
+
+function showToast(msg,dur=2400){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),dur);
+}
+
+function navigate(tab){
+  state.activeTab=tab;state.editingId=null;state.editingType=null;
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  const nb=document.getElementById('nav-'+tab);if(nb)nb.classList.add('active');
+  const c=document.getElementById('content');
+  c.classList.remove('fade-in');void c.offsetWidth;c.classList.add('fade-in');
+  render();
+}
+
+function toggleMore(){
+  const menu=document.getElementById('more-menu');
+  const overlay=document.getElementById('more-overlay');
+  const btn=document.getElementById('nav-more');
+  const isOpen=menu.style.display==='flex';
+  menu.style.display=isOpen?'none':'flex';
+  overlay.style.display=isOpen?'none':'block';
+  btn.classList.toggle('active',!isOpen);
+}
+
+// ── STATS ──
+function getStats(){
+  const sold=state.products.filter(p=>IS_SOLD(p.status));
+  const paid=state.products.filter(p=>IS_PAID(p.status));
+  const inStock=state.products.filter(p=>IS_STOCK(p.status));
+  return {
+    revenue:+paid.reduce((a,p)=>a+(p.sell||0),0).toFixed(2),
+    profit:+paid.reduce((a,p)=>a+(p.margin||0),0).toFixed(2),
+    purchases:+state.products.reduce((a,p)=>a+(p.buy||0),0).toFixed(2),
+    stockValue:+inStock.reduce((a,p)=>a+(p.buy||0),0).toFixed(2),
+    soldCount:sold.length,stockCount:inStock.length,
+    transitCount:state.products.filter(p=>p.status==='En transit').length,
+    recuCount:state.products.filter(p=>p.status==='Re\u00e7u').length,
+    envoyeCount:state.products.filter(p=>p.status==='Envoy\u00e9').length,
+    attenteCount:state.products.filter(p=>p.status==='Paiement en attente').length,
+    payeCount:state.products.filter(p=>['Pay\u00e9','Vendu'].includes(p.status)).length,
+  };
+}
+
+function getMonthStats(offset){
+  const now=new Date();
+  const t=new Date(now.getFullYear(),now.getMonth()+offset,1);
+  const m=t.getMonth(),y=t.getFullYear();
+  // Only count products with status Payé or Vendu AND with a soldDate in that month
+  const paye=state.products.filter(p=>{
+    if(!['Pay\u00e9','Vendu'].includes(p.status)) return false;
+    if(!p.soldDate) return false;
+    const d=new Date(p.soldDate);
+    return d.getMonth()===m && d.getFullYear()===y;
+  });
+  return {
+    revenue:+paye.reduce((a,p)=>a+(p.sell||0),0).toFixed(2),
+    profit:+paye.reduce((a,p)=>a+(p.margin||0),0).toFixed(2),
+    count:paye.length,
+  };
+}
+
+function trendBadge(cur,prev){
+  if(prev===0&&cur===0) return '<span style="font-size:10px;color:rgba(255,255,255,.25)">Pas encore de donn\u00e9es</span>';
+  if(prev===0) return '<span style="font-size:10px;color:var(--green);font-weight:700">&#128640; Nouveau ce mois</span>';
+  const pct=((cur-prev)/prev*100).toFixed(1);
+  const up=pct>=0;
+  return `<span style="font-size:10px;color:${up?'var(--green)':'var(--red)'};font-weight:700">${up?'\u25b2':'\u25bc'} ${Math.abs(pct)}% vs mois dernier</span>`;
+}
+
+// ── ANIMATED COUNTER ──
+function animateCount(el,target,isEuro,dur=1100){
+  const start=performance.now();
+  function step(now){
+    const p=Math.min((now-start)/dur,1);
+    const e=1-Math.pow(1-p,3);
+    const v=target*e;
+    el.textContent=isEuro?(v.toFixed(2).replace('.',',')+' \u20ac'):Math.round(v);
+    if(p<1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+function runCounters(){
+  document.querySelectorAll('[data-count]').forEach(el=>{
+    animateCount(el,parseFloat(el.dataset.count),el.dataset.euro==='1');
+  });
+}
+
+// ── PARTICLES ──
+function resetAllData(){
+  showConfirm('Supprimer TOUTES les données ? Irréversible.', ()=>{
+  state.products=[];
+  state.notes=[];
+  state.objectifs={};
+  state.calculBuy='';
+  state.calculSell='';
+  saveState();
+  showToast('🗑 Données effacées');
+  render();
+  });
+}
+
+function initParticles(){
+  const c=document.getElementById('particles');
+  if(!c) return;
+  for(let i=0;i<30;i++){
+    const p=document.createElement('div');
+    p.className='particle';
+    p.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-duration:${Math.random()*4+2}s;animation-delay:-${Math.random()*6}s`;
+    c.appendChild(p);
+  }
+}
+
+// ── ACTIONS ──
+function addPurchase(){
+  const name=document.getElementById('p-name').value.trim();
+  const buy=parseFloat(document.getElementById('p-buy').value);
+  const source=document.getElementById('p-source').value;
+  const status=document.getElementById('p-status').value||'Re\u00e7u';
+  const date=document.getElementById('p-date').value||new Date().toISOString().split('T')[0];
+  const brand=document.getElementById('p-brand').value.trim();
+  const color=document.getElementById('p-color').value.trim();
+  const size=(document.getElementById('p-size')||{value:''}).value.trim();
+  const type=document.getElementById('p-type').value;
+  if(!name||isNaN(buy)){showToast('\u26a0\ufe0f Nom et prix requis');return;}
+  const listingUrl=(document.getElementById('p-listing')||{value:''}).value.trim();
+  state.products.unshift({id:Date.now(),name,buy,source,date,status,brand,color,type,size,listingUrl});
+  saveState();showToast('\u2705 Produit ajout\u00e9 !');render();
+}
+
+function filterSalesProduct(q){
+  const sel=document.getElementById('s-product');
+  if(!sel) return;
+  const sf=state.saleFilter||{type:'',brand:'',color:'',size:''};
+  let inStock=state.products.filter(p=>IS_STOCK(p.status));
+  if(sf.type) inStock=inStock.filter(p=>p.type===sf.type);
+  if(sf.brand) inStock=inStock.filter(p=>p.brand===sf.brand);
+  if(sf.color) inStock=inStock.filter(p=>p.color===sf.color);
+  const filtered=q?inStock.filter(p=>p.name.toLowerCase().includes(q.toLowerCase())||
+    (p.brand&&p.brand.toLowerCase().includes(q.toLowerCase()))||
+    (p.type&&p.type.toLowerCase().includes(q.toLowerCase()))):inStock;
+  const current=sel.value;
+  sel.innerHTML='<option value="">Sélectionner un produit</option>'+
+    filtered.map(p=>`<option value="${p.id}" ${p.id==current?'selected':''}>${esc(p.name)}${p.brand?' — '+esc(p.brand):''}${p.type?' ('+esc(p.type)+')':''} — ${EUR(p.buy)}</option>`).join('');
+}
+
+function setSaleFilter(key,val){
+  if(!state.saleFilter) state.saleFilter={type:'',brand:'',color:'',size:''};
+  state.saleFilter[key]=val;
+  render();
+}
+
+function addSale(){
+  const pid=parseInt(document.getElementById('s-product').value);
+  const sell=parseFloat(document.getElementById('s-sell').value);
+  const platform=document.getElementById('s-platform').value;
+  const status=document.getElementById('s-status').value||'Envoy\u00e9';
+  const soldDate=document.getElementById('s-date').value||new Date().toISOString().split('T')[0];
+  if(!pid||isNaN(sell)){showToast('\u26a0\ufe0f Produit et prix requis');return;}
+  state.products=state.products.map(p=>{
+    if(p.id===pid) return{...p,sell,sellPlatform:platform,margin:+(sell-p.buy).toFixed(2),status,soldDate};
+    return p;
+  });
+  saveState();showToast('\ud83d\udcb8 Vente enregistr\u00e9e !');render();
+}
+
+function deleteProduct(id){
+  showConfirm('Supprimer ce produit ?', ()=>{
+    state.products=state.products.filter(p=>p.id!==id);
+    saveState();render();
+  });
+}
+function deleteSale(id){
+  showConfirm('Supprimer cette vente ?<br>Le produit retournera en stock.',()=>{
+    state.products=state.products.map(p=>{
+      if(p.id===id) return{id:p.id,name:p.name,buy:p.buy,source:p.source,date:p.date,status:'Reçu',brand:p.brand,color:p.color,type:p.type,size:p.size};
+      return p;
+    });
+    saveState();showToast('✅ Remis en stock');render();
+  });
+}
+function editProduct(id){state.editingId=id;state.editingType='stock';render();}
+function editSale(id){state.editingId=id;state.editingType='sale';render();}
+function cancelEdit(){state.editingId=null;state.editingType=null;render();}
+
+function saveEditProduct(){
+  const name=document.getElementById('edit-name').value.trim();
+  const buy=parseFloat(document.getElementById('edit-buy').value);
+  const source=document.getElementById('edit-source').value;
+  const date=document.getElementById('edit-date').value;
+  const status=document.getElementById('edit-pstatus').value;
+  const brand=(document.getElementById('edit-brand')||{}).value||'';
+  const color=(document.getElementById('edit-color')||{}).value||'';
+  const size=(document.getElementById('edit-size')||{}).value||'';
+  const type=(document.getElementById('edit-type')||{}).value||'';
+  if(!name||isNaN(buy)){showToast('Nom et prix requis');return;}
+  const listingUrl=(document.getElementById('edit-listing')||{value:''}).value.trim();
+  state.products=state.products.map(p=>p.id===state.editingId?{...p,name,buy,source,date,status,brand,color,type,size,listingUrl}:p);
+  state.editingId=null;state.editingType=null;
+  saveState();showToast('\u2705 Modifi\u00e9 !');render();
+}
+function saveEditSale(){
+  const sell=parseFloat(document.getElementById('edit-sell').value);
+  const platform=document.getElementById('edit-platform').value;
+  const soldDate=document.getElementById('edit-solddate').value;
+  const status=document.getElementById('edit-sstatus').value;
+  if(isNaN(sell)){showToast('Prix requis');return;}
+  state.products=state.products.map(p=>p.id===state.editingId?{...p,sell,sellPlatform:platform,soldDate,status,margin:+(sell-p.buy).toFixed(2)}:p);
+  state.editingId=null;state.editingType=null;
+  saveState();showToast('\u2705 Vente modifi\u00e9e !');render();
+}
+
+function setStockView(v){state.stockView=v;state.stockSearch='';state.salesSearch='';render();}
+function setYear(y){state.selectedYear=y;render();}
+function setCalcul(k,v){
+  if(k==='platform'){state.calculPlatform=v;render();return;} // platform buttons = full render ok
+  if(k==='buy') state.calculBuy=v;
+  if(k==='sell') state.calculSell=v;
+  // Only update result, don't re-render whole page
+  updateCalculResult();
+}
+
+function updateCalculResult(){
+  const platforms=[
+    {name:'Vinted',fees:0,fixed:0},
+    {name:'Leboncoin',fees:0,fixed:0},
+    {name:'eBay',fees:0.12,fixed:0.35},
+    {name:'Facebook',fees:0.05,fixed:0},
+    {name:'Autre',fees:0,fixed:0},
+  ];
+  const pid=state.calculPlatform||'Vinted';
+  const plat=platforms.find(p=>p.name===pid)||platforms[0];
+  const buy=parseFloat(state.calculBuy||0);
+  const sell=parseFloat(state.calculSell||0);
+  const fees=sell*plat.fees+plat.fixed;
+  const profit=sell-buy-fees;
+  const margin=sell>0?(profit/sell*100):0;
+  const pc=profit>=0?'var(--green)':'var(--red)';
+  const res=document.getElementById('calcul-result');
+  if(!res) return;
+  res.innerHTML=`
+    <div class="g2" style="gap:10px">
+      <div style="text-align:center;padding:14px;background:rgba(0,0,0,.25);border-radius:14px">
+        <p style="font-size:10px;color:rgba(255,255,255,.35);margin-bottom:5px">BÉNÉFICE NET</p>
+        <p style="font-family:'Syne',sans-serif;font-weight:900;font-size:26px;color:${pc}">${profit>=0?'+':''}${profit.toFixed(2).replace('.',',')} €</p>
+      </div>
+      <div style="text-align:center;padding:14px;background:rgba(0,0,0,.25);border-radius:14px">
+        <p style="font-size:10px;color:rgba(255,255,255,.35);margin-bottom:5px">MARGE</p>
+        <p style="font-family:'Syne',sans-serif;font-weight:900;font-size:26px;color:${pc}">${margin.toFixed(1).replace('.',',')}%</p>
+      </div>
+      ${fees>0?`<div style="text-align:center;padding:12px;background:rgba(0,0,0,.25);border-radius:14px;grid-column:1/-1"><p style="font-size:10px;color:rgba(255,255,255,.35);margin-bottom:4px">FRAIS PLATEFORME</p><p style="font-family:'Syne',sans-serif;font-weight:700;font-size:18px;color:var(--red)">-${fees.toFixed(2).replace('.',',')} €</p></div>`:''}
+    </div>`;
+}
+function setObjectif(k,v){
+  if(!state.objectifs) state.objectifs={};
+  state.objectifs[k]=v;
+  saveState();
+  updateObjectifBars();
+}
+
+function updateObjectifBars(){
+  const now=new Date();
+  const cur=getMonthStats(0);
+  const obj=state.objectifs||{};
+  const ventesCur=state.products.filter(p=>{
+    if(!['Pay\u00e9','Vendu'].includes(p.status)||!p.soldDate) return false;
+    const d=new Date(p.soldDate);
+    return d.getMonth()===now.getMonth()&&d.getFullYear()===now.getFullYear();
+  }).length;
+
+  function updateBar(id, val, target, color){
+    const el=document.getElementById(id);
+    if(!el) return;
+    const pct=target>0?Math.min(val/target*100,100):0;
+    el.innerHTML=`<div class="prog-track"><div class="prog-fill" style="width:${pct}%;background:${color}"></div></div>
+      <p style="font-size:10px;color:rgba(255,255,255,.25);margin-top:3px">${pct.toFixed(0)}% de l\u2019objectif</p>`;
+  }
+
+  updateBar('bar-ca', cur.revenue, parseFloat(obj.ca||0), 'linear-gradient(90deg,var(--gold),var(--gold2))');
+  updateBar('bar-profit', cur.profit, parseFloat(obj.profit||0), 'linear-gradient(90deg,var(--green),#86efac)');
+  updateBar('bar-ventes', ventesCur, parseInt(obj.ventes||0), 'linear-gradient(90deg,var(--blue),#93c5fd)');
+}
+function selectConseils(id){state.conseilsSelected=state.conseilsSelected===id?null:id;render();}
+function setFilter(type,val){
+  if(type==='brand') state.filterBrand=val;
+  if(type==='color') state.filterColor=val;
+  if(type==='type') state.filterType=val;
+  if(type==='size') state.filterSize=val;
+  render();
+}
+function clearFilters(){
+  state.filterBrand='';state.filterColor='';state.filterType='';state.filterSize='';render();
+}
+
+function setSearch(type,val){
+  if(type==='stock') state.stockSearch=val;
+  else state.salesSearch=val;
+  // Only re-render the rows, not the whole page (keeps keyboard open)
+  const inStock=state.products.filter(p=>IS_STOCK(p.status));
+  const sold=state.products.filter(p=>IS_SOLD(p.status));
+  const q=state.stockSearch||'';
+  const qs=state.salesSearch||'';
+  if(type==='stock'){
+    const filt=q?inStock.filter(p=>p.name.toLowerCase().includes(q.toLowerCase())):inStock;
+    const container=document.getElementById('stock-rows');
+    if(container) container.innerHTML=filt.length?filt.map(p=>stockRowHTML(p)).join(''):'<p class="empty">Aucun r\u00e9sultat</p>';
+  } else {
+    const filt=qs?sold.filter(p=>p.name.toLowerCase().includes(qs.toLowerCase())):sold;
+    const container=document.getElementById('sale-rows');
+    if(container) container.innerHTML=filt.length?filt.map(p=>saleRowHTML(p)).join(''):'<p class="empty">Aucun r\u00e9sultat</p>';
+  }
+}
+
+function stockRowHTML(p){
+  if(p.id===state.editingId&&state.editingType==='stock') return `<div class="row" style="flex-wrap:wrap;gap:8px"><div style="width:100%">
+    <p class="section-title">\u270f\ufe0f Modifier</p><div class="sy">
+    <input id="edit-name" class="input" type="text" value="${esc(p.name)}"/>
+    <div class="g2">
+      <input id="edit-brand" class="input" type="text" placeholder="Marque" value="${esc(p.brand||'')}"/>
+      <input id="edit-color" class="input" type="text" placeholder="Couleur" value="${esc(p.color||'')}"/>
+    </div>
+    <input id="edit-size" class="input" type="text" placeholder="&#128207; Taille (ex: M, L, 42...)" value="${esc(p.size||'')}" autocomplete="off"/>
+    <select id="edit-type" class="input">
+      <option value="">Type de vêtement</option>
+      <option ${p.type==="T-Shirt"?'selected':''}>T-Shirt</option>
+<option ${p.type==="Chemise"?'selected':''}>Chemise</option>
+<option ${p.type==="Pull"?'selected':''}>Pull</option>
+<option ${p.type==="Sweat à capuche"?'selected':''}>Sweat à capuche</option>
+<option ${p.type==="Veste"?'selected':''}>Veste</option>
+<option ${p.type==="Manteau"?'selected':''}>Manteau</option>
+<option ${p.type==="Doudoune"?'selected':''}>Doudoune</option>
+<option ${p.type==="Jean"?'selected':''}>Jean</option>
+<option ${p.type==="Pantalon"?'selected':''}>Pantalon</option>
+<option ${p.type==="Jogging"?'selected':''}>Jogging</option>
+<option ${p.type==="Short"?'selected':''}>Short</option>
+<option ${p.type==="Bermuda"?'selected':''}>Bermuda</option>
+<option ${p.type==="Robe"?'selected':''}>Robe</option>
+<option ${p.type==="Jupe"?'selected':''}>Jupe</option>
+<option ${p.type==="Salopette"?'selected':''}>Salopette</option>
+<option ${p.type==="Top"?'selected':''}>Top</option>
+<option ${p.type==="Gilet"?'selected':''}>Gilet</option>
+<option ${p.type==="Cardigan"?'selected':''}>Cardigan</option>
+<option ${p.type==="Blazer"?'selected':''}>Blazer</option>
+<option ${p.type==="Kimono"?'selected':''}>Kimono</option>
+<option ${p.type==="Survêtement"?'selected':''}>Survêtement</option>
+<option ${p.type==="Body"?'selected':''}>Body</option>
+<option ${p.type==="Sneakers"?'selected':''}>Sneakers</option>
+<option ${p.type==="Chaussures"?'selected':''}>Chaussures</option>
+<option ${p.type==="Sandales"?'selected':''}>Sandales</option>
+<option ${p.type==="Bottes"?'selected':''}>Bottes</option>
+<option ${p.type==="Chaussettes"?'selected':''}>Chaussettes</option>
+<option ${p.type==="Casquette"?'selected':''}>Casquette</option>
+<option ${p.type==="Chapeau"?'selected':''}>Chapeau</option>
+<option ${p.type==="Bonnet"?'selected':''}>Bonnet</option>
+<option ${p.type==="Écharpe"?'selected':''}>Écharpe</option>
+<option ${p.type==="Ceinture"?'selected':''}>Ceinture</option>
+<option ${p.type==="Sac"?'selected':''}>Sac</option>
+<option ${p.type==="Sacoche"?'selected':''}>Sacoche</option>
+<option ${p.type==="Maillot de bain"?'selected':''}>Maillot de bain</option>
+<option ${p.type==="Pyjama"?'selected':''}>Pyjama</option>
+<option ${p.type==="Autre"?'selected':''}>Autre</option>
+    </select>
+    <div class="g2"><input id="edit-date" class="input" type="date" value="${p.date||''}"/><input id="edit-buy" class="input" type="number" step="0.01" value="${p.buy}"/></div>
+    <input id="edit-listing" class="input" type="url" placeholder="&#128279; Lien annonce" value="${esc(p.listingUrl||'')}" autocomplete="off" autocorrect="off"/>
+    <select id="edit-source" class="input">${['Vinted','Leboncoin','Facebook Marketplace','eBay','Autre'].map(s=>`<option ${p.source===s?'selected':''}>${s}</option>`).join('')}</select>
+    <select id="edit-pstatus" class="input">${STOCK_ST.map(s=>`<option value="${s.val}" ${p.status===s.val?'selected':''}>${s.label}</option>`).join('')}</select>
+    <div class="g2"><button class="btn" onclick="saveEditProduct()">Enregistrer</button><button class="btn-cancel" onclick="cancelEdit()">Annuler</button></div>
+    </div></div></div>`;
+  return `<div class="row"><div style="flex:1">
+    <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap">
+      <p class="row-name">${esc(p.name)}</p>
+      ${p.type?`<span style="font-size:10px;color:rgba(255,255,255,.4);background:rgba(255,255,255,.06);padding:2px 8px;border-radius:50px">${esc(p.type)}</span>`:''}
+      ${p.brand?`<span style="font-size:10px;font-weight:700;color:var(--gold);background:rgba(201,168,76,.12);padding:2px 8px;border-radius:50px">${esc(p.brand)}</span>`:''}
+      ${p.color?`<span style="font-size:10px;color:rgba(255,255,255,.4);background:rgba(255,255,255,.06);padding:2px 8px;border-radius:50px">${esc(p.color)}</span>`:''}
+      ${p.size?`<span style="font-size:10px;font-weight:700;color:rgba(255,255,255,.7);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);padding:2px 9px;border-radius:50px">&#128207; ${esc(p.size)}</span>`:''}
+    </div>
+    <div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:4px">${getBadge(p.status)}<span class="row-meta">${esc(p.source||'')}</span>${p.listingUrl?`<a href="${esc(p.listingUrl)}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:3px;font-size:10px;font-weight:700;color:var(--gold);background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.25);padding:2px 9px;border-radius:50px;text-decoration:none">&#128279; Annonce</a>`:''}</div></div>
+    <div style="display:flex;align-items:center;gap:6px;margin-left:6px">
+    <span class="row-price">${EUR(p.buy)}</span>
+    <button onclick="editProduct(${p.id})" class="btn-sm">\u270f\ufe0f</button>
+    <button onclick="deleteProduct(${p.id})" class="btn-red">\ud83d\uddd1</button>
+    </div></div>`;
+}
+
+function saleRowHTML(p){
+  if(p.id===state.editingId&&state.editingType==='sale') return `<div class="row" style="flex-wrap:wrap;gap:8px"><div style="width:100%">
+    <p class="section-title">\u270f\ufe0f Modifier — ${esc(p.name)}</p><div class="sy">
+    <div class="g2"><input id="edit-solddate" class="input" type="date" value="${p.soldDate||''}"/><input id="edit-sell" class="input" type="number" step="0.01" value="${p.sell||''}"/></div>
+    <select id="edit-platform" class="input">${['Vinted','Leboncoin','eBay','Facebook Marketplace','Autre'].map(s=>`<option ${p.sellPlatform===s?'selected':''}>${s}</option>`).join('')}</select>
+    <select id="edit-sstatus" class="input">${SALE_ST.map(s=>`<option value="${s.val}" ${p.status===s.val?'selected':''}>${s.label}</option>`).join('')}</select>
+    <div class="g2"><button class="btn" onclick="saveEditSale()">Enregistrer</button><button class="btn-cancel" onclick="cancelEdit()">Annuler</button></div>
+    </div></div></div>`;
+  return `<div class="row" style="flex-wrap:wrap;gap:6px">
+    <div style="flex:1;min-width:140px">
+      <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap">
+        <p class="row-name">${esc(p.name)}</p>
+        ${p.type?`<span style="font-size:10px;color:rgba(255,255,255,.4);background:rgba(255,255,255,.06);padding:2px 8px;border-radius:50px">${esc(p.type)}</span>`:''}
+        ${p.brand?`<span style="font-size:10px;font-weight:700;color:var(--gold);background:rgba(201,168,76,.12);padding:2px 8px;border-radius:50px">${esc(p.brand)}</span>`:''}
+        ${p.color?`<span style="font-size:10px;color:rgba(255,255,255,.4);background:rgba(255,255,255,.06);padding:2px 8px;border-radius:50px">${esc(p.color)}</span>`:''}
+      </div>
+      <div style="margin-top:3px">${getBadge(p.status)}</div>
+      <div class="sale-info">
+      <span>${EUR(p.buy)} \u2192 ${EUR(p.sell)} = <strong style="color:var(--green)">${EUR(p.margin)}</strong></span>
+      <span>${esc(p.sellPlatform||'')}${p.soldDate?' \u2022 '+p.soldDate:''}</span></div></div>
+    <div style="display:flex;gap:5px;align-items:center">
+    <button onclick="editSale(${p.id})" class="btn-sm">\u270f\ufe0f</button>
+    <button onclick="deleteSale(${p.id})" class="btn-red">\ud83d\uddd1</button>
+    </div></div>`;
+}
+
+function addNote(){
+  const text=document.getElementById('note-input').value.trim();
+  if(!text) return;
+  if(!state.notes)state.notes=[];
+  state.notes.unshift({text,date:new Date().toLocaleDateString('fr-FR')});
+  saveState();showToast('\u2705 Note ajout\u00e9e !');render();
+}
+function deleteNote(i){
+  showConfirm('Supprimer cette note ?', ()=>{
+    state.notes.splice(i,1);
+    saveState();render();
+  });
+}
+
+function exportData(){
+  var data=JSON.stringify({products:state.products,notes:state.notes,objectifs:state.objectifs},null,2);
+  var overlay=document.createElement('div');
+  overlay.className='confirm-overlay';
+  overlay.style.cssText='position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.75);display:flex;align-items:flex-start;justify-content:center;padding:40px 20px';
+  var box=document.createElement('div');box.className='confirm-box';
+  box.style.cssText='max-width:360px;width:100%;max-height:75vh;display:flex;flex-direction:column;gap:10px';
+  var title=document.createElement('p');title.style.cssText='font-weight:800;font-size:14px;color:#C9A84C';title.textContent='Mes donnees ALESTAR';
+  var hint=document.createElement('p');hint.style.cssText='font-size:11px;color:rgba(255,255,255,.45)';hint.textContent='Appuie longuement > Tout selectionner > Copier > Envoie dans le chat.';
+  var ta=document.createElement('textarea');ta.readOnly=true;ta.value=data;
+  ta.style.cssText='flex:1;min-height:280px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:10px;color:#4ade80;font-size:10px;font-family:monospace;resize:none;-webkit-user-select:text;user-select:text';
+  var btn=document.createElement('button');btn.textContent='Fermer';
+  btn.style.cssText='background:#C9A84C;color:#000;border:none;border-radius:14px;padding:12px;font-weight:700;font-size:13px;cursor:pointer';
+  btn.onclick=function(){overlay.remove();};
+  box.appendChild(title);box.appendChild(hint);box.appendChild(ta);box.appendChild(btn);
+  overlay.appendChild(box);document.body.appendChild(overlay);
+}
+function exportCSV(){
+  const headers=['Nom','Achat (EUR)','Vente (EUR)','Marge (EUR)','Statut','Source','Plateforme','Date achat','Date vente'];
+  const rows=state.products.map(p=>[
+    p.name||'',p.buy||'',p.sell||'',p.margin||'',
+    p.status||'',p.source||'',p.sellPlatform||'',
+    p.date||'',p.soldDate||''
+  ].map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(';'));
+  const csv='﻿'+headers.join(';')+'\n'+rows.join('\n');
+  const blob=new Blob([csv],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='ALESTAR-export-'+new Date().toISOString().split('T')[0]+'.csv';
+  a.click();
+  showToast('\ud83d\udcca Export CSV t\u00e9l\u00e9charg\u00e9 !');
+}
+
+// ── PDF ──
+function downloadReport(month,dataJson){
+  const data=JSON.parse(dataJson);
+  try{
+    const{jsPDF}=window.jspdf;
+    const doc=new jsPDF({orientation:'portrait',unit:'mm',format:'a4'});
+    doc.setFillColor(10,10,10);doc.rect(0,0,210,42,'F');
+    doc.setTextColor(255,255,255);doc.setFontSize(20);doc.setFont('helvetica','bold');
+    doc.text('ALESTAR RESELL',20,18);
+    doc.setFontSize(10);doc.setFont('helvetica','normal');
+    doc.text('Rapport — '+month+' '+state.selectedYear,20,30);
+    doc.setTextColor(10,10,10);doc.setFillColor(248,248,248);
+    doc.roundedRect(10,50,190,52,4,4,'F');
+    doc.setFontSize(10);doc.setFont('helvetica','bold');
+    doc.text("CA :",20,62);doc.text('Benefices :',20,74);doc.text('Achats :',20,86);doc.text('Ventes :',20,98);
+    doc.setFont('helvetica','normal');
+    doc.text(String(data.revenue).replace('.',',')+' EUR',80,62);
+    doc.text(String(data.profit).replace('.',',')+' EUR',80,74);
+    doc.text(String(data.purchases).replace('.',',')+' EUR',80,86);
+    doc.text(String(data.salesCount),80,98);
+    if(data.lines&&data.lines.length){
+      doc.setFillColor(10,10,10);doc.rect(10,112,190,8,'F');
+      doc.setTextColor(255,255,255);doc.setFontSize(9);doc.setFont('helvetica','bold');
+      doc.text('Produit',14,117);doc.text('Achat',105,117);doc.text('Vente',140,117);doc.text('Marge',172,117);
+      doc.setTextColor(10,10,10);doc.setFont('helvetica','normal');
+      let y=129;
+      data.lines.forEach((line,i)=>{
+        if(i%2===0){doc.setFillColor(250,250,250);doc.rect(10,y-6,190,9,'F');}
+        const p=line.split('|');
+        doc.text((p[0]||'').trim().substring(0,28),14,y);
+        doc.text((p[1]||'').replace('Achat ',''),105,y);
+        doc.text((p[2]||'').replace('Vente ',''),140,y);
+        doc.text((p[3]||'').replace('Marge ',''),172,y);
+        y+=10;if(y>275){doc.addPage();y=20;}
+      });
+    }
+    doc.setFontSize(8);doc.setTextColor(160,160,160);
+    doc.text('ALESTAR Resell — '+new Date().toLocaleDateString('fr-FR'),20,285);
+    doc.save('ALESTAR-'+month+'-'+state.selectedYear+'.pdf');
+    showToast('\ud83d\udcc4 PDF t\u00e9l\u00e9charg\u00e9 !');
+  }catch(e){showToast('Erreur PDF');}
+}
+
+// ── RENDER DASHBOARD ──
+function renderDashboard(){
+  const s=getStats();
+  const m0=getMonthStats(0),m1=getMonthStats(-1);
+  return `
+  <div class="mb6">
+    <h1 class="page-title">Bonjour &#128075;</h1>
+    <p style="color:rgba(255,255,255,.35);font-size:13px">Ton business en un coup d\u2019\u0153il</p>
+  </div>
+  <div class="hero mb6">
+    <p class="hero-label">\u2728 B\u00e9n\u00e9fices totaux</p>
+    <p class="hero-value" data-count="${s.profit}" data-euro="1">0 \u20ac</p>
+  </div>
+  <div class="g2 mb6">
+    <div class="stat glass">
+      <p class="stat-label">Chiffre d\u2019affaires</p>
+      <p class="stat-value" data-count="${s.revenue}" data-euro="1">0 \u20ac</p>
+      <div style="margin-top:5px">${trendBadge(m0.revenue,m1.revenue)}</div>
+    </div>
+    <div class="stat glass">
+      <p class="stat-label">Achats totaux</p>
+      <p class="stat-value" data-count="${s.purchases}" data-euro="1">0 \u20ac</p>
+    </div>
+    <div class="stat glass">
+      <p class="stat-label">Valeur stock</p>
+      <p class="stat-value" data-count="${s.stockValue}" data-euro="1">0 \u20ac</p>
+    </div>
+    <div class="stat glass">
+      <p class="stat-label">Produits vendus</p>
+      <p class="stat-value" data-count="${s.soldCount}" data-euro="0">0</p>
+      <div style="margin-top:5px">${trendBadge(m0.count,m1.count)}</div>
+    </div>
+  </div>
+  <p class="section-title" style="margin-bottom:10px">&#128203; Suivi de tes produits</p>
+  <p style="font-size:10px;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:1px;margin-bottom:7px">\ud83d\uded2 Achats</p>
+  <div class="g2 mb4">
+    <div style="background:rgba(29,78,216,.12);border:1px solid rgba(29,78,216,.25);border-radius:16px;padding:12px;text-align:center">
+      <div style="font-size:9px;color:#93c5fd;text-transform:uppercase;letter-spacing:.5px;margin-bottom:5px">\ud83d\ude9a En transit</div>
+      <div style="font-family:'Syne',sans-serif;font-weight:900;font-size:28px;color:#60a5fa">${s.transitCount}</div>
+      <div style="font-size:9px;color:rgba(255,255,255,.3);margin-top:3px">Pas encore re\u00e7u</div>
+    </div>
+    <div style="background:rgba(126,34,206,.12);border:1px solid rgba(126,34,206,.25);border-radius:16px;padding:12px;text-align:center">
+      <div style="font-size:9px;color:#d8b4fe;text-transform:uppercase;letter-spacing:.5px;margin-bottom:5px">\ud83d\udce6 Re\u00e7u</div>
+      <div style="font-family:'Syne',sans-serif;font-weight:900;font-size:28px;color:#c084fc">${s.recuCount}</div>
+      <div style="font-size:9px;color:rgba(255,255,255,.3);margin-top:3px">Chez toi</div>
+    </div>
+  </div>
+  <p style="font-size:10px;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:1px;margin-bottom:7px">\ud83d\udcb8 Ventes</p>
+  <div class="g3 mb6">
+    <div style="background:rgba(194,65,12,.12);border:1px solid rgba(194,65,12,.25);border-radius:16px;padding:11px;text-align:center">
+      <div style="font-size:8px;color:#fdba74;text-transform:uppercase;letter-spacing:.3px;margin-bottom:4px">\ud83d\udce4 Envoy\u00e9</div>
+      <div style="font-family:'Syne',sans-serif;font-weight:900;font-size:24px;color:#fb923c">${s.envoyeCount}</div>
+      <div style="font-size:8px;color:rgba(255,255,255,.25);margin-top:2px">Colis parti</div>
+    </div>
+    <div style="background:rgba(133,77,14,.12);border:1px solid rgba(133,77,14,.25);border-radius:16px;padding:11px;text-align:center">
+      <div style="font-size:8px;color:#fde68a;text-transform:uppercase;letter-spacing:.3px;margin-bottom:4px">\u23f3 Attente</div>
+      <div style="font-family:'Syne',sans-serif;font-weight:900;font-size:24px;color:#fbbf24">${s.attenteCount}</div>
+      <div style="font-size:8px;color:rgba(255,255,255,.25);margin-top:2px">Vinted bloque</div>
+    </div>
+    <div style="background:rgba(21,128,61,.12);border:1px solid rgba(21,128,61,.25);border-radius:16px;padding:11px;text-align:center">
+      <div style="font-size:8px;color:#86efac;text-transform:uppercase;letter-spacing:.3px;margin-bottom:4px">\u2705 Pay\u00e9</div>
+      <div style="font-family:'Syne',sans-serif;font-weight:900;font-size:24px;color:#4ade80">${s.payeCount}</div>
+      <div style="font-size:8px;color:rgba(255,255,255,.25);margin-top:2px">Argent re\u00e7u</div>
+    </div>
+  </div>`;
+}
+
+// ── RENDER STOCK ──
+function renderStock(){
+  const s=getStats();
+  const allInStock=state.products.filter(p=>IS_STOCK(p.status));
+  const allSold=state.products.filter(p=>IS_SOLD(p.status));
+  const q=state.stockSearch||'';
+  const qs=state.salesSearch||'';
+  const fb=state.filterBrand||'';
+  const fc=state.filterColor||'';
+  const ft=state.filterType||'';
+  const fs=state.filterSize||'';
+  const allBrands=[...new Set(state.products.map(p=>p.brand).filter(Boolean))].sort();
+  const allColors=[...new Set(state.products.map(p=>p.color).filter(Boolean))].sort();
+  const allTypes=[...new Set(state.products.map(p=>p.type).filter(Boolean))].sort();
+  const allSizes=[...new Set(state.products.map(p=>p.size).filter(Boolean))].sort((a,b)=>{
+    const order=['XXS','XS','S','M','L','XL','XXL','XXXL'];
+    const ai=order.indexOf(a.toUpperCase()),bi=order.indexOf(b.toUpperCase());
+    if(ai!==-1&&bi!==-1) return ai-bi;
+    if(ai!==-1) return -1; if(bi!==-1) return 1;
+    return a.localeCompare(b);
+  });
+
+  // Apply filters
+  let inStock=allInStock;
+  let sold=allSold;
+  if(fb){inStock=inStock.filter(p=>p.brand===fb);sold=sold.filter(p=>p.brand===fb);}
+  if(fc){inStock=inStock.filter(p=>p.color===fc);sold=sold.filter(p=>p.color===fc);}
+  if(fs){inStock=inStock.filter(p=>p.size===fs);sold=sold.filter(p=>p.size===fs);}
+  if(ft){inStock=inStock.filter(p=>p.type===ft);sold=sold.filter(p=>p.type===ft);}
+  const filtStock=q?inStock.filter(p=>p.name.toLowerCase().includes(q.toLowerCase())):inStock;
+  const filtSold=qs?sold.filter(p=>p.name.toLowerCase().includes(qs.toLowerCase())):sold;
+  const eId=state.editingType==='stock'?state.editingId:null;
+  const esId=state.editingType==='sale'?state.editingId:null;
+
+  const hasFilters=fb||fc||ft||fs;
+  const filtersHTML='';
+
+  const stockRows=filtStock.length?filtStock.map(p=>stockRowHTML(p)).join(''):'<p class="empty">Aucun r\u00e9sultat</p>';
+  const saleRows=filtSold.length?filtSold.map(p=>saleRowHTML(p)).join(''):'<p class="empty">Aucun r\u00e9sultat</p>';
+
+  return `<h1 class="page-title">&#128230; Stock</h1>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;margin-bottom:14px">
+    <div class="stat glass"><p class="stat-label">Valeur</p><p class="stat-value" style="font-size:16px">${EUR(s.stockValue)}</p></div>
+    <div class="stat glass"><p class="stat-label">En stock</p><p class="stat-value" style="font-size:16px">${s.stockCount}</p></div>
+    <div class="stat glass"><p class="stat-label">Vendus</p><p class="stat-value" style="font-size:16px">${s.soldCount}</p></div>
+  </div>
+  <div class="tog-grp">
+    <button class="tog-btn ${state.stockView==='stock'?'active':''}" onclick="setStockView('stock')">&#128230; Inventaire</button>
+    <button class="tog-btn ${state.stockView==='sales'?'active':''}" onclick="setStockView('sales')">&#128184; Ventes</button>
+  </div>
+  ${filtersHTML}
+  <div class="search-wrap" style="margin-bottom:8px">
+    <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input class="input search-input" type="text" placeholder="Rechercher un produit..."
+      value="${esc(state.stockView==='stock'?q:qs)}"
+      oninput="setSearch('${state.stockView}',this.value)"
+      autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:${hasFilters?'6px':'12px'}">
+    <select class="input" style="padding:9px 10px;font-size:11px;font-weight:600;font-family:'Syne',sans-serif;border-color:${ft?'var(--gold)':'rgba(255,255,255,.12)'};color:${ft?'var(--gold)':'rgba(255,255,255,.4)'}"
+      onchange="setFilter('type',this.value)">
+      <option value="">&#128085; Type</option>
+      ${allTypes.map(t=>`<option value="${esc(t)}" ${ft===t?'selected':''}>${esc(t)}</option>`).join('')}
+    </select>
+    <select class="input" style="padding:9px 10px;font-size:11px;font-weight:600;font-family:'Syne',sans-serif;border-color:${fb?'var(--gold)':'rgba(255,255,255,.12)'};color:${fb?'var(--gold)':'rgba(255,255,255,.4)'}"
+      onchange="setFilter('brand',this.value)">
+      <option value="">&#11088; Marque</option>
+      ${allBrands.map(b=>`<option value="${esc(b)}" ${fb===b?'selected':''}>${esc(b)}</option>`).join('')}
+    </select>
+    <select class="input" style="padding:9px 10px;font-size:11px;font-weight:600;font-family:'Syne',sans-serif;border-color:${fc?'var(--gold)':'rgba(255,255,255,.12)'};color:${fc?'var(--gold)':'rgba(255,255,255,.4)'}"
+      onchange="setFilter('color',this.value)">
+      <option value="">&#127912; Couleur</option>
+      ${allColors.map(c=>`<option value="${esc(c)}" ${fc===c?'selected':''}>${esc(c)}</option>`).join('')}
+    </select>
+    <select class="input" style="padding:9px 10px;font-size:11px;font-weight:600;font-family:'Syne',sans-serif;border-color:${fs?'var(--gold)':'rgba(255,255,255,.12)'};color:${fs?'var(--gold)':'rgba(255,255,255,.4)'}"
+      onchange="setFilter('size',this.value)">
+      <option value="">&#128207; Taille</option>
+      ${allSizes.map(s=>`<option value="${esc(s)}" ${fs===s?'selected':''}>${esc(s)}</option>`).join('')}
+    </select>
+  </div>
+  ${hasFilters?`<div style="margin-bottom:10px"><button onclick="clearFilters()" style="font-size:11px;color:var(--red);background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.2);border-radius:50px;padding:5px 12px;cursor:pointer;font-weight:700">&#10005; Effacer les filtres</button></div>`:''}
+  <div class="glass" style="padding:14px">
+    <p class="section-title">${state.stockView==='stock'?'&#128230; Inventaire actuel':'&#128184; Historique des ventes'}</p>
+    <div id="${state.stockView==='stock'?'stock-rows':'sale-rows'}">${state.stockView==='stock'?stockRows:saleRows}</div>
+  </div>`;
+}
+
+// ── RENDER PURCHASES ──
+function renderPurchases(){
+  return `<h1 class="page-title">&#128717; Achats</h1>
+  <div class="glass" style="padding:18px">
+    <p class="section-title">Ajouter un achat</p>
+    <div class="sy">
+      <input id="p-name" class="input" type="text" placeholder="&#128722; Nom du produit"/>
+      <div class="g2">
+        <input id="p-date" class="input" type="date"/>
+        <input id="p-buy" class="input" type="number" step="0.01" placeholder="&#128184; Prix d’achat (€)"/>
+      </div>
+      <select id="p-source" class="input">
+        <option value="">&#128279; Source d’achat</option>
+        <option>Vinted</option><option>Leboncoin</option><option>Facebook Marketplace</option><option>eBay</option><option>Autre</option>
+      </select>
+      <select id="p-type" class="input">
+        <option value="">&#128085; Type de vêtement</option>
+        <option>T-Shirt</option><option>Chemise</option><option>Pull</option><option>Sweat à capuche</option><option>Veste</option><option>Manteau</option><option>Doudoune</option><option>Jean</option><option>Pantalon</option><option>Jogging</option><option>Short</option><option>Bermuda</option><option>Robe</option><option>Jupe</option><option>Salopette</option><option>Top</option><option>Gilet</option><option>Cardigan</option><option>Blazer</option><option>Kimono</option><option>Survêtement</option><option>Body</option><option>Sneakers</option><option>Chaussures</option><option>Sandales</option><option>Bottes</option><option>Chaussettes</option><option>Casquette</option><option>Chapeau</option><option>Bonnet</option><option>Écharpe</option><option>Ceinture</option><option>Sac</option><option>Sacoche</option><option>Maillot de bain</option><option>Pyjama</option><option>Autre</option>
+      </select>
+      <div class="g2">
+        <input id="p-brand" class="input" type="text" placeholder="&#11088; Marque (ex: Nike)"/>
+        <input id="p-color" class="input" type="text" placeholder="&#127912; Couleur (ex: Noir)"/>
+      </div>
+      <div class="g2">
+        <input id="p-size" class="input" type="text" placeholder="&#128207; Taille (ex: M, L, 42)" autocomplete="off"/>
+        <select id="p-status" class="input">
+          ${STOCK_ST.map(s=>`<option value="${s.val}">${s.label}</option>`).join('')}
+        </select>
+      </div>
+      <input id="p-listing" class="input" type="url" placeholder="&#128279; Lien annonce (Vinted, eBay, Leboncoin...)" autocomplete="off" autocorrect="off" autocapitalize="off"/>
+      <button class="btn" onclick="addPurchase()">Ajouter au stock</button>
+    </div>
+  </div>`;
+}
+
+// ── RENDER SALES ──
+function renderSales(){
+  const allInStock=state.products.filter(p=>IS_STOCK(p.status));
+  const sf=state.saleFilter||{type:'',brand:'',color:'',size:''};
+  const allTypes=[...new Set(allInStock.map(p=>p.type).filter(Boolean))].sort();
+  const allBrands=[...new Set(allInStock.map(p=>p.brand).filter(Boolean))].sort();
+  const allColors=[...new Set(allInStock.map(p=>p.color).filter(Boolean))].sort();
+  const allSizesS=[...new Set(allInStock.map(p=>p.size).filter(Boolean))].sort((a,b)=>{
+    const order=['XXS','XS','S','M','L','XL','XXL','XXXL'];
+    const ai=order.indexOf(a.toUpperCase()),bi=order.indexOf(b.toUpperCase());
+    if(ai!==-1&&bi!==-1) return ai-bi;
+    if(ai!==-1) return -1; if(bi!==-1) return 1;
+    return a.localeCompare(b);
+  });
+  let filtered=allInStock;
+  if(sf.type) filtered=filtered.filter(p=>p.type===sf.type);
+  if(sf.brand) filtered=filtered.filter(p=>p.brand===sf.brand);
+  if(sf.color) filtered=filtered.filter(p=>p.color===sf.color);
+  if(sf.size)  filtered=filtered.filter(p=>p.size===sf.size);
+  const hasFilters=sf.type||sf.brand||sf.color||sf.size;
+  const opts=filtered.length
+    ?filtered.map(p=>`<option value="${p.id}">${esc(p.name)}${p.brand?' — '+esc(p.brand):''}${p.type?' ('+esc(p.type)+')':''} — ${EUR(p.buy)}</option>`).join('')
+    :'<option disabled>Aucun produit trouvé</option>';
+  return `<h1 class="page-title">&#128184; Ventes</h1>
+  <div class="glass" style="padding:18px">
+    <p class="section-title">Enregistrer une vente</p>
+    <div class="sy">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px">
+        <select class="input" style="padding:9px 10px;font-size:11px;font-weight:600;font-family:'Syne',sans-serif;border-color:${sf.type?'var(--gold)':'rgba(255,255,255,.12)'};color:${sf.type?'var(--gold)':'rgba(255,255,255,.4)'}" onchange="setSaleFilter('type',this.value)">
+          <option value="">&#128085; Type</option>
+          ${allTypes.map(t=>`<option value="${esc(t)}" ${sf.type===t?'selected':''}>${esc(t)}</option>`).join('')}
+        </select>
+        <select class="input" style="padding:9px 10px;font-size:11px;font-weight:600;font-family:'Syne',sans-serif;border-color:${sf.brand?'var(--gold)':'rgba(255,255,255,.12)'};color:${sf.brand?'var(--gold)':'rgba(255,255,255,.4)'}" onchange="setSaleFilter('brand',this.value)">
+          <option value="">&#11088; Marque</option>
+          ${allBrands.map(b=>`<option value="${esc(b)}" ${sf.brand===b?'selected':''}>${esc(b)}</option>`).join('')}
+        </select>
+        <select class="input" style="padding:9px 10px;font-size:11px;font-weight:600;font-family:'Syne',sans-serif;border-color:${sf.color?'var(--gold)':'rgba(255,255,255,.12)'};color:${sf.color?'var(--gold)':'rgba(255,255,255,.4)'}" onchange="setSaleFilter('color',this.value)">
+          <option value="">&#127912; Couleur</option>
+          ${allColors.map(c=>`<option value="${esc(c)}" ${sf.color===c?'selected':''}>${esc(c)}</option>`).join('')}
+        </select>
+        <select class="input" style="padding:9px 10px;font-size:11px;font-weight:600;font-family:'Syne',sans-serif;border-color:${sf.size?'var(--gold)':'rgba(255,255,255,.12)'};color:${sf.size?'var(--gold)':'rgba(255,255,255,.4)'}" onchange="setSaleFilter('size',this.value)">
+          <option value="">&#128207; Taille</option>
+          ${allSizesS.map(s=>`<option value="${esc(s)}" ${sf.size===s?'selected':''}>${esc(s)}</option>`).join('')}
+        </select>
+      </div>
+      ${hasFilters?`<button onclick="setSaleFilter('clear','')" style="font-size:11px;color:var(--red);background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.2);border-radius:50px;padding:5px 12px;cursor:pointer;font-weight:700">&#10005; Effacer les filtres</button>`:''}
+      <select id="s-product" class="input"><option value="">Sélectionner un produit</option>${opts}</select>
+      <div class="g2">
+        <input id="s-date" class="input" type="date"/>
+        <input id="s-sell" class="input" type="number" step="0.01" placeholder="Prix de vente (\u20ac)"/>
+      </div>
+      <select id="s-platform" class="input">
+        <option value="">Plateforme de vente</option>
+        <option>Vinted</option><option>Leboncoin</option><option>eBay</option><option>Facebook Marketplace</option><option>Autre</option>
+      </select>
+      <select id="s-status" class="input">
+        ${SALE_ST.map(s=>`<option value="${s.val}">${s.label}</option>`).join('')}
+      </select>
+      <button class="btn" onclick="addSale()">Enregistrer la vente</button>
+    </div>
+  </div>`;
+}
+
+function setSaleFilter(key,val){
+  if(!state.saleFilter) state.saleFilter={type:'',brand:'',color:'',size:''};
+  if(key==='clear'){state.saleFilter={type:'',brand:'',color:'',size:''};}
+  else state.saleFilter[key]=val;
+  render();
+}
+
+function renderStats(){
+  const months=['Jan','Fév','Mar','Avr','Mai','Juin','Juil','Aoû','Sep','Oct','Nov','Déc'];
+  const now=new Date();
+  const data=months.map((m,i)=>{
+    const paid=state.products.filter(p=>{
+      if(!IS_PAID(p.status)||!p.soldDate) return false;
+      const d=new Date(p.soldDate);
+      return d.getMonth()===i&&d.getFullYear()===now.getFullYear();
+    });
+    const bought=state.products.filter(p=>{
+      if(!p.date) return false;
+      const d=new Date(p.date);
+      return d.getMonth()===i&&d.getFullYear()===now.getFullYear();
+    });
+    return{
+      month:m,
+      revenue:+paid.reduce((a,p)=>a+(p.sell||0),0).toFixed(2),
+      profit:+paid.reduce((a,p)=>a+(p.margin||0),0).toFixed(2),
+      purchases:+bought.reduce((a,p)=>a+(p.buy||0),0).toFixed(2),
+    };
+  });
+
+  function buildChart(dataKey,color,labelColor){
+    const vals=data.map(d=>d[dataKey]);
+    const maxVal=Math.max(...vals,1);
+    return data.map((d,i)=>{
+      const v=d[dataKey];
+      const h=Math.max(v/maxVal*80,v>0?4:1);
+      const active=i===now.getMonth();
+      return `<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:0">
+        ${active&&v>0?`<p style="font-size:7px;color:${labelColor};font-weight:800;margin-bottom:2px;white-space:nowrap">${v.toFixed(0)}€</p>`:'<p style="font-size:7px;margin-bottom:2px">&nbsp;</p>'}
+        <div style="width:100%;background:${active?color:'rgba(255,255,255,.12)'};border-radius:3px 3px 0 0;height:${h}px;min-height:1px;transition:height .4s"></div>
+        <p style="font-size:7px;color:${active?labelColor:'rgba(255,255,255,.3)'};font-weight:${active?700:400};margin-top:3px">${d.month}</p>
+      </div>`;
+    }).join('');
+  }
+
+  // Mois en cours uniquement pour les cartes du haut
+  const curMonth=now.getMonth();
+  const totRev=data[curMonth].revenue;
+  const totProfit=data[curMonth].profit;
+  const totPurchases=data[curMonth].purchases;
+  const monthName=['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'][curMonth];
+
+  const platCounts={};
+  state.products.filter(p=>IS_PAID(p.status)&&p.sellPlatform).forEach(p=>{
+    platCounts[p.sellPlatform]=(platCounts[p.sellPlatform]||0)+1;
+  });
+  const bestPlat=Object.entries(platCounts).sort((a,b)=>b[1]-a[1])[0];
+  const bestProduct=state.products.filter(p=>IS_PAID(p.status)&&p.margin>0).sort((a,b)=>b.margin-a.margin)[0];
+
+  return `<h1 class="page-title">&#128202; Statistiques</h1>
+
+  <div class="g3 mb4">
+    <div style="grid-column:1/-1;text-align:center;margin-bottom:2px">
+      <span style="font-size:10px;color:rgba(255,255,255,.35);font-weight:600">${monthName} ${now.getFullYear()}</span>
+    </div>
+    <div class="glass" style="padding:12px;text-align:center;border-color:rgba(201,168,76,.25)">
+      <p style="font-size:9px;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px">CA</p>
+      <p style="font-family:'Syne',sans-serif;font-weight:900;font-size:15px;color:var(--gold)">${EUR(totRev)}</p>
+    </div>
+    <div class="glass" style="padding:12px;text-align:center;border-color:rgba(74,222,128,.25)">
+      <p style="font-size:9px;color:#4ade80;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px">Bénéf</p>
+      <p style="font-family:'Syne',sans-serif;font-weight:900;font-size:15px;color:#4ade80">+${EUR(totProfit)}</p>
+    </div>
+    <div class="glass" style="padding:12px;text-align:center;border-color:rgba(248,113,113,.25)">
+      <p style="font-size:9px;color:#f87171;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px">Achats</p>
+      <p style="font-family:'Syne',sans-serif;font-weight:900;font-size:15px;color:#f87171">${EUR(totPurchases)}</p>
+    </div>
+  </div>
+
+  <div class="glass" style="padding:14px;margin-bottom:10px">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+      <p class="section-title" style="margin-bottom:0;color:var(--gold)">&#128200; Chiffre d'affaires</p>
+      <span style="font-size:10px;color:rgba(255,255,255,.3)">${now.getFullYear()}</span>
+    </div>
+    <div style="display:flex;align-items:flex-end;gap:2px;height:95px">${buildChart('revenue','linear-gradient(180deg,#C9A84C,#8a5a10)','#C9A84C')}</div>
+  </div>
+
+  <div class="glass" style="padding:14px;margin-bottom:10px">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+      <p class="section-title" style="margin-bottom:0;color:#4ade80">&#128200; Bénéfices</p>
+      <span style="font-size:10px;color:rgba(255,255,255,.3)">${now.getFullYear()}</span>
+    </div>
+    <div style="display:flex;align-items:flex-end;gap:2px;height:95px">${buildChart('profit','linear-gradient(180deg,#4ade80,#15803d)','#4ade80')}</div>
+  </div>
+
+  <div class="glass" style="padding:14px;margin-bottom:12px">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+      <p class="section-title" style="margin-bottom:0;color:#f87171">&#128200; Dépenses / Achats</p>
+      <span style="font-size:10px;color:rgba(255,255,255,.3)">${now.getFullYear()}</span>
+    </div>
+    <div style="display:flex;align-items:flex-end;gap:2px;height:95px">${buildChart('purchases','linear-gradient(180deg,#f87171,#b91c1c)','#f87171')}</div>
+  </div>
+
+  <div class="g2 mb4">
+    <div class="glass" style="padding:14px">
+      <p class="stat-label">&#127942; Meilleure plateforme</p>
+      <p class="stat-value" style="font-size:16px;margin-top:4px">${bestPlat?bestPlat[0]:'—'}</p>
+      <p style="font-size:10px;color:rgba(255,255,255,.3);margin-top:3px">${bestPlat?bestPlat[1]+' vente(s)':'Pas encore de données'}</p>
+    </div>
+    <div class="glass" style="padding:14px">
+      <p class="stat-label">&#128165; Meilleure marge</p>
+      <p class="stat-value" style="font-size:15px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${bestProduct?esc(bestProduct.name.substring(0,14)):'—'}</p>
+      <p style="font-size:10px;color:var(--green);margin-top:3px;font-weight:700">${bestProduct?'+'+EUR(bestProduct.margin):'Pas encore de données'}</p>
+    </div>
+  </div>
+
+  <div class="glass" style="padding:16px">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+      <p class="section-title" style="margin-bottom:0">Export des données</p>
+    </div>
+    <button class="btn" onclick="exportCSV()" style="margin-bottom:8px">&#128202; Exporter en CSV (Excel)</button>
+    <button class="btn" onclick="exportData()" style="background:linear-gradient(135deg,#4ade80,#15803d)">&#128190; Exporter mes donnees (JSON)</button>
+  </div>`;
+}
+
+
+function renderReports(){
+  const months=['Janvier','F\u00e9vrier','Mars','Avril','Mai','Juin','Juillet','Ao\u00fbt','Septembre','Octobre','Novembre','D\u00e9cembre'];
+  const years=['2024','2025','2026','2027','2028','2029','2030'];
+  const rows=months.map((month,idx)=>{
+    const mSales=state.products.filter(p=>{
+      if(!IS_PAID(p.status)||!p.soldDate) return false;
+      const d=new Date(p.soldDate);
+      return d.getMonth()===idx&&String(d.getFullYear())===state.selectedYear;
+    });
+    const mPurchases=state.products.filter(p=>{
+      if(!p.date) return false;
+      const d=new Date(p.date);
+      return d.getMonth()===idx&&String(d.getFullYear())===state.selectedYear;
+    });
+    const revenue=+mSales.reduce((a,p)=>a+(p.sell||0),0).toFixed(2);
+    const profit=+mSales.reduce((a,p)=>a+(p.margin||0),0).toFixed(2);
+    const purchases=+mPurchases.reduce((a,p)=>a+(p.buy||0),0).toFixed(2);
+    const lines=mSales.map(p=>`${p.name}|Achat ${p.buy}|Vente ${p.sell}|Marge ${p.margin}`);
+    const dj=JSON.stringify(JSON.stringify({revenue,profit,purchases,salesCount:mSales.length,lines}));
+    return `<div class="report-row glass">
+      <div><p class="report-month">${month}</p>
+      <div class="report-stats"><span>&#128176; ${EUR(revenue)}</span><span>&#128200; ${EUR(profit)}</span><span>&#128722; ${EUR(purchases)}</span></div></div>
+      <button class="btn-pdf" onclick='downloadReport("${month}",${dj})'>PDF</button>
+    </div>`;
+  }).join('');
+  const yearOpts=years.map(y=>`<option ${y===state.selectedYear?'selected':''}>${y}</option>`).join('');
+  return `<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">
+    <h1 class="page-title" style="margin-bottom:0">&#129518; Rapports</h1>
+    <select class="input" style="width:auto;padding:8px 12px;font-family:'Syne',sans-serif;font-weight:700;font-size:13px" onchange="setYear(this.value)">${yearOpts}</select>
+  </div>
+  <div>${rows}</div>`;
+}
+
+// ── RENDER CALCUL ──
+function renderCalcul(){
+  const platforms=[
+    {name:'Vinted',fees:0,fixed:0,desc:'Frais vendeur : 0\u20ac (pay\u00e9s par l\u2019acheteur)'},
+    {name:'Leboncoin',fees:0,fixed:0,desc:'Frais vendeur : 0\u20ac (vente directe)'},
+    {name:'eBay',fees:0.12,fixed:0.35,desc:'Frais vendeur : 12% + 0,35\u20ac'},
+    {name:'Facebook',fees:0.05,fixed:0,desc:'Frais vendeur : 5%'},
+    {name:'Autre',fees:0,fixed:0,desc:'Sans frais'},
+  ];
+  const pid=state.calculPlatform||'Vinted';
+  const plat=platforms.find(p=>p.name===pid)||platforms[0];
+  const buy=parseFloat(state.calculBuy||0);
+  const sell=parseFloat(state.calculSell||0);
+  const fees=sell*plat.fees+plat.fixed;
+  const profit=sell-buy-fees;
+  const margin=sell>0?(profit/sell*100):0;
+  const pc=profit>=0?'var(--green)':'var(--red)';
+  const platBtns=platforms.map(p=>`<button onclick="setCalcul('platform','${p.name}')" style="padding:7px 12px;border-radius:11px;border:1.5px solid ${pid===p.name?'var(--gold)':'rgba(255,255,255,.1)'};background:${pid===p.name?'rgba(201,168,76,.18)':'rgba(255,255,255,.03)'};color:${pid===p.name?'var(--gold)':'rgba(255,255,255,.45)'};font-family:'Syne',sans-serif;font-weight:700;font-size:11px;cursor:pointer">${p.name}</button>`).join('');
+  return `<h1 class="page-title">&#128201; Calculateur</h1>
+  <div class="glass" style="padding:18px;margin-bottom:12px">
+    <p class="section-title">Plateforme</p>
+    <div style="display:flex;flex-wrap:wrap;gap:7px;margin-bottom:8px">${platBtns}</div>
+    <p style="font-size:10px;color:rgba(255,255,255,.3);margin-top:5px">${plat.desc}</p>
+  </div>
+  <div class="glass" style="padding:18px;margin-bottom:12px">
+    <p class="section-title">Tes prix</p>
+    <div class="sy">
+      <div><p style="font-size:11px;color:rgba(255,255,255,.35);margin-bottom:5px">Prix d\u2019achat (\u20ac)</p>
+      <input class="input" type="number" step="0.01" placeholder="Ex: 8,00" value="${state.calculBuy||''}" oninput="setCalcul('buy',this.value)"/></div>
+      <div><p style="font-size:11px;color:rgba(255,255,255,.35);margin-bottom:5px">Prix de vente vis\u00e9 (\u20ac)</p>
+      <input class="input" type="number" step="0.01" placeholder="Ex: 25,00" value="${state.calculSell||''}" oninput="setCalcul('sell',this.value)"/></div>
+    </div>
+  </div>
+  <div style="background:linear-gradient(135deg,rgba(201,168,76,.12),rgba(201,168,76,.04));border:1px solid rgba(201,168,76,.25);border-radius:22px;padding:18px">
+    <p class="section-title" style="color:var(--gold)">R\u00e9sultat</p>
+    <div id="calcul-result">
+    <div class="g2" style="gap:10px">
+      <div style="text-align:center;padding:14px;background:rgba(0,0,0,.25);border-radius:14px">
+        <p style="font-size:10px;color:rgba(255,255,255,.35);margin-bottom:5px">B\u00c9N\u00c9FICE NET</p>
+        <p style="font-family:'Syne',sans-serif;font-weight:900;font-size:26px;color:${pc}">${profit>=0?'+':''}${profit.toFixed(2).replace('.',',')} \u20ac</p>
+      </div>
+      <div style="text-align:center;padding:14px;background:rgba(0,0,0,.25);border-radius:14px">
+        <p style="font-size:10px;color:rgba(255,255,255,.35);margin-bottom:5px">MARGE</p>
+        <p style="font-family:'Syne',sans-serif;font-weight:900;font-size:26px;color:${pc}">${margin.toFixed(1).replace('.',',')}%</p>
+      </div>
+      ${fees>0?`<div style="text-align:center;padding:12px;background:rgba(0,0,0,.25);border-radius:14px;grid-column:1/-1"><p style="font-size:10px;color:rgba(255,255,255,.35);margin-bottom:4px">FRAIS PLATEFORME</p><p style="font-family:'Syne',sans-serif;font-weight:700;font-size:18px;color:var(--red)">-${fees.toFixed(2).replace('.',',')} \u20ac</p></div>`:''}
+    </div>
+    </div>
+  </div>`;
+}
+
+// ── RENDER OBJECTIFS ──
+function renderObjectifs(){
+  const now=new Date();
+  const mn=['Janvier','F\u00e9vrier','Mars','Avril','Mai','Juin','Juillet','Ao\u00fbt','Septembre','Octobre','Novembre','D\u00e9cembre'][now.getMonth()];
+  const obj=state.objectifs||{};
+  const cur=getMonthStats(0);
+  const ventesCur=state.products.filter(p=>{
+    if(!['Pay\u00e9','Vendu'].includes(p.status)||!p.soldDate) return false;
+    const d=new Date(p.soldDate);
+    return d.getMonth()===now.getMonth()&&d.getFullYear()===now.getFullYear();
+  }).length;
+  function bar(val,target,color){
+    const pct=target>0?Math.min(val/target*100,100):0;
+    return `<div class="prog-track"><div class="prog-fill" style="width:${pct}%;background:${color}"></div></div>
+    <p style="font-size:10px;color:rgba(255,255,255,.25);margin-top:3px">${pct.toFixed(0)}% de l\u2019objectif</p>`;
+  }
+  return `<h1 class="page-title">&#127919; Objectifs</h1>
+  <div class="glass-gold" style="padding:14px;margin-bottom:12px">
+    <p style="font-size:12px;color:rgba(255,255,255,.55)">&#128197; Objectifs fixes \u2014 <strong style="color:var(--gold)">${mn} ${now.getFullYear()}</strong></p>
+  </div>
+  <div class="glass" style="padding:18px;margin-bottom:12px">
+    <p class="section-title">D\u00e9finir mes objectifs</p>
+    <div class="sy">
+      <div><p style="font-size:11px;color:rgba(255,255,255,.35);margin-bottom:5px">Chiffre d\u2019affaires vis\u00e9 (\u20ac)</p>
+      <input class="input" type="number" placeholder="Ex: 500" value="${obj.ca||''}" oninput="setObjectif('ca',this.value)"/></div>
+      <div><p style="font-size:11px;color:rgba(255,255,255,.35);margin-bottom:5px">B\u00e9n\u00e9fices vis\u00e9s (\u20ac)</p>
+      <input class="input" type="number" placeholder="Ex: 200" value="${obj.profit||''}" oninput="setObjectif('profit',this.value)"/></div>
+      <div><p style="font-size:11px;color:rgba(255,255,255,.35);margin-bottom:5px">Nombre de ventes vis\u00e9es</p>
+      <input class="input" type="number" placeholder="Ex: 20" value="${obj.ventes||''}" oninput="setObjectif('ventes',this.value)"/></div>
+    </div>
+  </div>
+  <div class="glass" style="padding:18px">
+    <p class="section-title">Ma progression ce mois</p>
+    <div class="sy">
+      <div>
+        <div style="display:flex;justify-content:space-between"><p style="font-size:12px;color:#fff;font-weight:600">&#128176; Chiffre d\u2019affaires</p><p style="font-size:12px;color:var(--gold);font-weight:700">${EUR(cur.revenue)} / ${obj.ca?EUR(parseFloat(obj.ca)):'—'}</p></div>
+        <div id="bar-ca">${bar(cur.revenue,parseFloat(obj.ca||0),'linear-gradient(90deg,var(--gold),var(--gold2))')}</div>
+      </div>
+      <div>
+        <div style="display:flex;justify-content:space-between"><p style="font-size:12px;color:#fff;font-weight:600">&#128200; B\u00e9n\u00e9fices</p><p style="font-size:12px;color:var(--green);font-weight:700">${EUR(cur.profit)} / ${obj.profit?EUR(parseFloat(obj.profit)):'—'}</p></div>
+        <div id="bar-profit">${bar(cur.profit,parseFloat(obj.profit||0),'linear-gradient(90deg,var(--green),#86efac)')}</div>
+      </div>
+      <div>
+        <div style="display:flex;justify-content:space-between"><p style="font-size:12px;color:#fff;font-weight:600">&#9989; Ventes</p><p style="font-size:12px;color:var(--blue);font-weight:700">${ventesCur} / ${obj.ventes||'—'}</p></div>
+        <div id="bar-ventes">${bar(ventesCur,parseInt(obj.ventes||0),'linear-gradient(90deg,var(--blue),#93c5fd)')}</div>
+      </div>
+    </div>
+  </div>`;
+}
+
+// ── RENDER NOTES ──
+function renderNotes(){
+  const notes=state.notes||[];
+  const items=notes.length?notes.map((n,i)=>`
+    <div class="glass" style="padding:13px;display:flex;gap:9px;align-items:flex-start">
+      <div style="flex:1"><p style="font-size:13px;color:rgba(255,255,255,.8);line-height:1.5">${esc(n.text)}</p>
+      <p style="font-size:9px;color:rgba(255,255,255,.22);margin-top:4px">${n.date||''}</p></div>
+      <button onclick="deleteNote(${i})" class="btn-red" style="flex-shrink:0">\ud83d\uddd1</button>
+    </div>`).join(''):'<p class="empty">Aucune note pour l\u2019instant</p>';
+  return `<h1 class="page-title">&#128221; Notes</h1>
+  <div class="glass" style="padding:18px;margin-bottom:14px">
+    <p class="section-title">Nouvelle note</p>
+    <div class="sy">
+      <textarea id="note-input" class="input" rows="3" placeholder="Id\u00e9e, fournisseur, prix rep\u00e9r\u00e9..." style="resize:none;line-height:1.5"></textarea>
+      <button class="btn" onclick="addNote()">Ajouter</button>
+    </div>
+  </div>
+  <div class="sy">${items}</div>`;
+}
+
+function renderConseils(){
+
+const vetements=[
+  {id:'tshirt',    icon:'&#128085;', label:'T-Shirt'},
+  {id:'pull',      icon:'&#129509;', label:'Pull / Sweat'},
+  {id:'chemise',   icon:'&#128084;', label:'Chemise'},
+  {id:'jean',      icon:'&#128086;', label:'Jean / Pantalon'},
+  {id:'veste',     icon:'&#129399;', label:'Veste / Manteau'},
+  {id:'robe',      icon:'&#128087;', label:'Robe / Jupe'},
+  {id:'sneakers',  icon:'&#128095;', label:'Sneakers'},
+  {id:'sac',       icon:'&#128092;', label:'Sac / Sacoche'},
+  {id:'casquette', icon:'&#129346;', label:'Casquette'},
+  {id:'short',     icon:'&#129650;', label:'Short / Bermuda'},
+  {id:'jogging',   icon:'&#127965;', label:'Jogging / Surv\u00eat'},
+  {id:'doudoune',  icon:'&#129509;', label:'Doudoune'},
+];
+
+function cam(){
+  return '<g opacity="0.45">'
+    +'<path d="M8 8 L8 18 M8 8 L18 8" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/>'
+    +'<path d="M112 8 L112 18 M112 8 L102 8" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/>'
+    +'<path d="M8 122 L8 112 M8 122 L18 122" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/>'
+    +'<path d="M112 122 L112 112 M112 122 L102 122" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/>'
+    +'</g>';
+}
+function zoom(x,y,col){
+  return '<circle cx="'+x+'" cy="'+y+'" r="9" fill="none" stroke="'+col+'" stroke-width="1.8"/>'
+    +'<line x1="'+(x+6)+'" y1="'+(y+6)+'" x2="'+(x+12)+'" y2="'+(y+12)+'" stroke="'+col+'" stroke-width="2.2" stroke-linecap="round"/>'
+    +'<line x1="'+(x-3)+'" y1="'+y+'" x2="'+(x+3)+'" y2="'+y+'" stroke="'+col+'" stroke-width="1.5"/>'
+    +'<line x1="'+x+'" y1="'+(y-3)+'" x2="'+x+'" y2="'+(y+3)+'" stroke="'+col+'" stroke-width="1.5"/>';
+}
+function svgWrap(inner){
+  return '<svg viewBox="0 0 120 130" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block">'
+    +'<rect x="2" y="2" width="116" height="126" rx="6" fill="#0f172a" stroke="rgba(255,255,255,.08)" stroke-width="1"/>'
+    +inner+cam()+'</svg>';
+}
+function lbl(x,y,txt,col){
+  return '<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+col+'" font-size="7" font-family="sans-serif" font-weight="bold">'+txt+'</text>';
+}
+
+const photos={
+  tshirt:[
+    {label:'Face',tip:'A plat, fond blanc, bien centr\u00e9',svg:svgWrap(
+      '<rect x="25" y="38" width="70" height="80" rx="4" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<path d="M25 38 Q60 22 95 38" fill="none" stroke="#60a5fa" stroke-width="2"/>'
+      +'<path d="M25 38 L10 58 L25 64" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<path d="M95 38 L110 58 L95 64" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<circle cx="60" cy="17" r="7" fill="none" stroke="#94a3b8" stroke-width="1.5"/>'
+      +'<line x1="60" y1="24" x2="60" y2="38" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="2,2"/>'
+      +lbl(60,88,'FACE','#60a5fa')+lbl(60,98,'fond blanc','rgba(255,255,255,.35)')
+    )},
+    {label:'Dos',tip:'Retourner, m\u00eame angle',svg:svgWrap(
+      '<rect x="25" y="38" width="70" height="80" rx="4" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<path d="M25 38 Q60 22 95 38" fill="none" stroke="#c084fc" stroke-width="2"/>'
+      +'<path d="M25 38 L10 58 L25 64" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<path d="M95 38 L110 58 L95 64" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +lbl(60,88,'DOS','#c084fc')+lbl(60,98,'retourner','rgba(255,255,255,.35)')
+    )},
+    {label:'\u00c9tiquette',tip:'Zoom taille + marque',svg:svgWrap(
+      '<rect x="20" y="30" width="60" height="70" rx="4" fill="#1e3a5f" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<rect x="35" y="15" width="32" height="24" rx="3" fill="#0f172a" stroke="#4ade80" stroke-width="2"/>'
+      +'<line x1="42" y1="21" x2="59" y2="21" stroke="#4ade80" stroke-width="1.2"/>'
+      +'<line x1="39" y1="27" x2="62" y2="27" stroke="#4ade80" stroke-width="1.2"/>'
+      +'<text x="51" y="34" text-anchor="middle" fill="#4ade80" font-size="5" font-family="sans-serif">M / 38</text>'
+      +zoom(85,28,'#fbbf24')+lbl(60,112,'ZOOM \u00c9TIQUETTE','#4ade80')
+    )},
+    {label:'Zoom logo',tip:'Gros plan sur le logo',svg:svgWrap(
+      '<rect x="15" y="25" width="90" height="90" rx="6" fill="#1e293b" stroke="#fb923c" stroke-width="2"/>'
+      +'<rect x="25" y="35" width="70" height="70" rx="4" fill="#0f172a" stroke="rgba(255,255,255,.1)" stroke-width="1"/>'
+      +'<text x="60" y="68" text-anchor="middle" fill="#fb923c" font-size="11" font-family="sans-serif" font-weight="bold">LOGO</text>'
+      +'<text x="60" y="82" text-anchor="middle" fill="rgba(255,255,255,.3)" font-size="7" font-family="sans-serif">marque visible</text>'
+      +zoom(90,40,'#fbbf24')+lbl(60,118,'LOGO EN GROS PLAN','#fb923c')
+    )},
+  ],
+  pull:[
+    {label:'Face',tip:'A plat, fond clair',svg:svgWrap(
+      '<path d="M35 45 Q60 30 85 45 L90 55 L80 57 L80 110 L40 110 L40 57 L30 55 Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<path d="M47 30 Q60 22 73 30 L73 45 L47 45 Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<circle cx="60" cy="16" r="7" fill="none" stroke="#94a3b8" stroke-width="1.5"/>'
+      +lbl(60,122,'FACE COMPL\u00c8TE','#60a5fa')
+    )},
+    {label:'Dos',tip:'Retourner, m\u00eame cadrage',svg:svgWrap(
+      '<path d="M35 45 Q60 30 85 45 L90 55 L80 57 L80 110 L40 110 L40 57 L30 55 Z" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<path d="M47 30 Q60 22 73 30 L73 45 L47 45 Z" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +lbl(60,122,'DOS','#c084fc')
+    )},
+    {label:'Col',tip:'Type de col visible',svg:svgWrap(
+      '<path d="M35 55 Q60 30 85 55 L90 65 L80 67 L80 110 L40 110 L40 67 L30 65 Z" fill="#1e3a5f" stroke="rgba(255,255,255,.2)" stroke-width="1"/>'
+      +'<path d="M47 38 Q60 28 73 38 L73 55 L47 55 Z" fill="#1a2535" stroke="#4ade80" stroke-width="2"/>'
+      +zoom(82,36,'#fbbf24')+lbl(60,122,'ZOOM COL','#4ade80')
+    )},
+    {label:'\u00c9tiquette',tip:'Taille + mati\u00e8re',svg:svgWrap(
+      '<rect x="30" y="35" width="60" height="70" rx="4" fill="#1e3a5f" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<rect x="40" y="18" width="40" height="28" rx="3" fill="#0f172a" stroke="#fb923c" stroke-width="2"/>'
+      +'<line x1="47" y1="25" x2="73" y2="25" stroke="#fb923c" stroke-width="1.2"/>'
+      +'<line x1="45" y1="30" x2="75" y2="30" stroke="#fb923c" stroke-width="1.2"/>'
+      +'<text x="60" y="38" text-anchor="middle" fill="#fb923c" font-size="5.5" font-family="sans-serif">100% LAINE - L</text>'
+      +lbl(60,112,'MATI\u00c8RE + TAILLE','#fb923c')
+    )},
+    {label:'Texture',tip:'Mati\u00e8re en gros plan',svg:svgWrap(
+      '<rect x="15" y="20" width="90" height="90" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>'
+      +'<line x1="15" y1="30" x2="105" y2="30" stroke="#a78bfa" stroke-width="0.6" opacity="0.5"/>'
+      +'<line x1="15" y1="42" x2="105" y2="42" stroke="#a78bfa" stroke-width="0.6" opacity="0.5"/>'
+      +'<line x1="15" y1="54" x2="105" y2="54" stroke="#a78bfa" stroke-width="0.6" opacity="0.5"/>'
+      +'<line x1="25" y1="20" x2="25" y2="110" stroke="#a78bfa" stroke-width="0.6" opacity="0.5"/>'
+      +'<line x1="40" y1="20" x2="40" y2="110" stroke="#a78bfa" stroke-width="0.6" opacity="0.5"/>'
+      +'<line x1="55" y1="20" x2="55" y2="110" stroke="#a78bfa" stroke-width="0.6" opacity="0.5"/>'
+      +'<circle cx="60" cy="65" r="22" fill="none" stroke="#a78bfa" stroke-width="2"/>'
+      +'<text x="60" y="70" text-anchor="middle" fill="#a78bfa" font-size="8" font-family="sans-serif" font-weight="bold">TISSU</text>'
+      +lbl(60,118,'TEXTURE GROS PLAN','#a78bfa')
+    )},
+  ],
+  chemise:[
+    {label:'Face',tip:'Boutons visibles, \u00e0 plat',svg:svgWrap(
+      '<path d="M35 42 L30 36 Q60 25 90 36 L85 42 L95 55 L82 60 L82 112 L38 112 L38 60 L25 55 Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<line x1="60" y1="45" x2="60" y2="112" stroke="#60a5fa" stroke-width="1" stroke-dasharray="1,3"/>'
+      +'<circle cx="60" cy="52" r="2" fill="#60a5fa"/><circle cx="60" cy="64" r="2" fill="#60a5fa"/>'
+      +'<circle cx="60" cy="76" r="2" fill="#60a5fa"/><circle cx="60" cy="88" r="2" fill="#60a5fa"/>'
+      +lbl(60,122,'BOUTONS VISIBLES','#60a5fa')
+    )},
+    {label:'Col + poignets',tip:'Zoom col et poignets',svg:svgWrap(
+      '<path d="M35 50 L30 44 Q60 32 90 44 L85 50 L95 62 L82 67 L82 110 L38 110 L38 67 L25 62 Z" fill="#1e293b" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<path d="M46 38 L40 44 L55 50 Q60 34 65 50 L80 44 L74 38 Q60 30 46 38Z" fill="#0f172a" stroke="#4ade80" stroke-width="2"/>'
+      +'<rect x="22" y="75" width="16" height="28" rx="3" fill="#0f172a" stroke="#fb923c" stroke-width="2"/>'
+      +zoom(80,38,'#fbbf24')+zoom(25,88,'#fbbf24')+lbl(60,122,'COL + POIGNETS','#4ade80')
+    )},
+    {label:'Dos',tip:'Vue compl\u00e8te de dos',svg:svgWrap(
+      '<path d="M35 42 L30 36 Q60 25 90 36 L85 42 L95 55 L82 60 L82 112 L38 112 L38 60 L25 55 Z" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +lbl(60,88,'DOS','#c084fc')
+    )},
+    {label:'\u00c9tiquette',tip:'Taille + composition',svg:svgWrap(
+      '<rect x="30" y="30" width="60" height="72" rx="4" fill="#1e293b" stroke="rgba(255,255,255,.1)" stroke-width="1"/>'
+      +'<rect x="38" y="14" width="44" height="30" rx="3" fill="#0f172a" stroke="#4ade80" stroke-width="2"/>'
+      +'<line x1="46" y1="21" x2="74" y2="21" stroke="#4ade80" stroke-width="1.2"/>'
+      +'<line x1="43" y1="27" x2="77" y2="27" stroke="#4ade80" stroke-width="1.2"/>'
+      +'<text x="60" y="35" text-anchor="middle" fill="#4ade80" font-size="5" font-family="sans-serif">XL - 100% COTON</text>'
+      +lbl(60,112,'TAILLE + COMPOSITION','#4ade80')
+    )},
+    {label:'D\u00e9fauts',tip:'Toujours montrer les d\u00e9fauts',svg:svgWrap(
+      '<path d="M35 42 L30 36 Q60 25 90 36 L85 42 L95 55 L82 60 L82 112 L38 112 L38 60 L25 55 Z" fill="#1e293b" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<circle cx="58" cy="75" r="7" fill="#7f1d1d" stroke="#f87171" stroke-width="2"/>'
+      +'<text x="58" y="78" text-anchor="middle" fill="#f87171" font-size="8" font-family="sans-serif">!</text>'
+      +'<circle cx="62" cy="78" r="14" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="3,2"/>'
+      +zoom(82,72,'#fbbf24')+lbl(60,112,'ZOOMER LE D\u00c9FAUT','#f87171')
+    )},
+  ],
+  jean:[
+    {label:'Face',tip:'A plat, ceinture en haut',svg:svgWrap(
+      '<path d="M30 20 L90 20 L88 65 L65 65 L60 80 L55 65 L32 65 Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<rect x="32" y="65" width="28" height="48" rx="3" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<rect x="60" y="65" width="28" height="48" rx="3" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<line x1="30" y1="26" x2="90" y2="26" stroke="#60a5fa" stroke-width="1" stroke-dasharray="2,2" opacity="0.6"/>'
+      +lbl(60,122,'CEINTURE EN HAUT','#60a5fa')
+    )},
+    {label:'Dos + poches',tip:'Poches arri\u00e8re visibles',svg:svgWrap(
+      '<path d="M30 20 L90 20 L88 65 L65 65 L60 80 L55 65 L32 65 Z" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<rect x="32" y="65" width="28" height="48" rx="3" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<rect x="60" y="65" width="28" height="48" rx="3" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<rect x="35" y="30" width="20" height="18" rx="2" fill="none" stroke="#c084fc" stroke-width="1.5"/>'
+      +'<rect x="65" y="30" width="20" height="18" rx="2" fill="none" stroke="#c084fc" stroke-width="1.5"/>'
+      +lbl(60,122,'POCHES ARRI\u00c8RE','#c084fc')
+    )},
+    {label:'Taille W/L',tip:'W et L tr\u00e8s importants',svg:svgWrap(
+      '<rect x="20" y="25" width="80" height="85" rx="6" fill="#1e293b" stroke="#4ade80" stroke-width="2"/>'
+      +'<rect x="32" y="35" width="56" height="40" rx="3" fill="#0f172a" stroke="#4ade80" stroke-width="1.5"/>'
+      +'<text x="60" y="52" text-anchor="middle" fill="#4ade80" font-size="10" font-family="sans-serif" font-weight="bold">W32 L32</text>'
+      +'<text x="60" y="66" text-anchor="middle" fill="rgba(255,255,255,.5)" font-size="7" font-family="sans-serif">Waist x Length</text>'
+      +'<text x="60" y="90" text-anchor="middle" fill="#fbbf24" font-size="7" font-family="sans-serif" font-weight="bold">TRES IMPORTANT</text>'
+      +lbl(60,115,'TAILLE W/L','#4ade80')
+    )},
+    {label:'Bas des jambes',tip:'Usure au bas visible',svg:svgWrap(
+      '<rect x="25" y="10" width="30" height="80" rx="4" fill="#1e3a5f" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<rect x="65" y="10" width="30" height="80" rx="4" fill="#1e3a5f" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<path d="M25 85 Q30 95 55 90" fill="none" stroke="#fb923c" stroke-width="2"/>'
+      +'<path d="M65 85 Q70 95 95 90" fill="none" stroke="#fb923c" stroke-width="2"/>'
+      +zoom(60,97,'#fbbf24')+lbl(60,122,'USURE AU BAS','#fb923c')
+    )},
+    {label:'Ceinture',tip:'Fermeture et \u00e9tat',svg:svgWrap(
+      '<rect x="15" y="30" width="90" height="75" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>'
+      +'<rect x="25" y="40" width="70" height="22" rx="3" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>'
+      +'<rect x="52" y="44" width="16" height="14" rx="2" fill="#a78bfa" opacity="0.4"/>'
+      +'<text x="60" y="53" text-anchor="middle" fill="#a78bfa" font-size="6" font-family="sans-serif" font-weight="bold">BOUTON</text>'
+      +lbl(60,112,'CEINTURE + FERMETURE','#a78bfa')
+    )},
+  ],
+  veste:[
+    {label:'Face ouverte',tip:'Voir la doublure int\u00e9rieure',svg:svgWrap(
+      '<path d="M60 28 L45 35 L25 42 L22 65 L35 70 L35 115 L60 115 L60 28Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<path d="M60 28 L75 35 L95 42 L98 65 L85 70 L85 115 L60 115 L60 28Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<rect x="62" y="50" width="20" height="45" rx="2" fill="#0f172a" stroke="#60a5fa" stroke-width="1" stroke-dasharray="2,2" opacity="0.7"/>'
+      +'<text x="71" y="76" text-anchor="middle" fill="#60a5fa" font-size="6" font-family="sans-serif">DOUB.</text>'
+      +lbl(60,122,'OUVERTE - DOUBLURE','#60a5fa')
+    )},
+    {label:'Face ferm\u00e9e',tip:'Boutonn\u00e9e ou zipp\u00e9e',svg:svgWrap(
+      '<path d="M60 28 L45 35 L25 42 L22 65 L35 70 L35 115 L60 115 L60 28Z" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<path d="M60 28 L75 35 L95 42 L98 65 L85 70 L85 115 L60 115 L60 28Z" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<line x1="60" y1="35" x2="60" y2="115" stroke="#c084fc" stroke-width="1.5"/>'
+      +'<circle cx="60" cy="55" r="2.5" fill="#c084fc"/><circle cx="60" cy="70" r="2.5" fill="#c084fc"/><circle cx="60" cy="85" r="2.5" fill="#c084fc"/>'
+      +lbl(60,122,'FERM\u00c9E','#c084fc')
+    )},
+    {label:'Dos',tip:'Vue compl\u00e8te de dos',svg:svgWrap(
+      '<path d="M35 42 L25 55 L38 60 L38 115 L82 115 L82 60 L95 55 L85 42 Q60 28 35 42Z" fill="#1a2535" stroke="#4ade80" stroke-width="2"/>'
+      +lbl(60,88,'DOS','#4ade80')
+    )},
+    {label:'Doublure',tip:'Int\u00e9rieur et poches',svg:svgWrap(
+      '<rect x="15" y="20" width="90" height="95" rx="6" fill="#1a1a2e" stroke="#fb923c" stroke-width="2"/>'
+      +'<rect x="25" y="30" width="35" height="60" rx="3" fill="#0f172a" stroke="#fb923c" stroke-width="1.5"/>'
+      +'<rect x="62" y="30" width="35" height="60" rx="3" fill="#0f172a" stroke="#fb923c" stroke-width="1.5"/>'
+      +'<rect x="30" y="52" width="25" height="18" rx="2" fill="rgba(251,146,60,.15)" stroke="#fb923c" stroke-width="1.5"/>'
+      +'<rect x="67" y="52" width="25" height="18" rx="2" fill="rgba(251,146,60,.15)" stroke="#fb923c" stroke-width="1.5"/>'
+      +'<text x="43" y="63" text-anchor="middle" fill="#fb923c" font-size="6" font-family="sans-serif">POCHE</text>'
+      +'<text x="79" y="63" text-anchor="middle" fill="#fb923c" font-size="6" font-family="sans-serif">POCHE</text>'
+      +lbl(60,122,'DOUBLURE + POCHES','#fb923c')
+    )},
+    {label:'\u00c9tiquette',tip:'Marque bien lisible',svg:svgWrap(
+      '<rect x="20" y="20" width="80" height="90" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>'
+      +'<rect x="30" y="35" width="60" height="50" rx="3" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>'
+      +'<text x="60" y="55" text-anchor="middle" fill="#a78bfa" font-size="9" font-family="sans-serif" font-weight="bold">MARQUE</text>'
+      +'<text x="60" y="68" text-anchor="middle" fill="rgba(255,255,255,.4)" font-size="7" font-family="sans-serif">MADE IN ITALY</text>'
+      +lbl(60,112,'MARQUE LISIBLE','#a78bfa')
+    )},
+    {label:'D\u00e9fauts',tip:'Usure, accrocs, taches',svg:svgWrap(
+      '<path d="M35 42 L25 55 L38 60 L38 115 L82 115 L82 60 L95 55 L85 42 Q60 28 35 42Z" fill="#1e293b" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<circle cx="55" cy="72" r="6" fill="#7f1d1d" stroke="#f87171" stroke-width="2"/>'
+      +'<text x="55" y="75" text-anchor="middle" fill="#f87171" font-size="7" font-family="sans-serif">!</text>'
+      +'<circle cx="55" cy="72" r="14" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="3,2"/>'
+      +zoom(76,63,'#fbbf24')+lbl(60,112,'D\u00c9FAUTS EN GROS PLAN','#f87171')
+    )},
+  ],
+  robe:[
+    {label:'Face compl\u00e8te',tip:'Enti\u00e8re, fond blanc',svg:svgWrap(
+      '<path d="M44 18 Q60 12 76 18 L80 35 L95 115 L25 115 L40 35 Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<path d="M44 18 L40 35 L80 35 L76 18Z" fill="#1a2535" stroke="#60a5fa" stroke-width="1.5"/>'
+      +'<circle cx="60" cy="10" r="6" fill="none" stroke="#94a3b8" stroke-width="1.5"/>'
+      +lbl(60,122,'ENTI\u00c8RE, FOND BLANC','#60a5fa')
+    )},
+    {label:'Dos + fermeture',tip:'Fermeture \u00e9clair visible',svg:svgWrap(
+      '<path d="M44 18 Q60 12 76 18 L80 35 L95 115 L25 115 L40 35 Z" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<line x1="60" y1="18" x2="60" y2="65" stroke="#c084fc" stroke-width="2"/>'
+      +'<rect x="57" y="65" width="6" height="8" rx="1" fill="#c084fc"/>'
+      +lbl(60,122,'FERMETURE \u00c9CLAIR','#c084fc')
+    )},
+    {label:'Zoom haut',tip:'Encolure et finitions',svg:svgWrap(
+      '<path d="M30 55 Q60 35 90 55 L95 90 L25 90 Z" fill="#1e3a5f" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<path d="M42 42 Q60 30 78 42" fill="none" stroke="#4ade80" stroke-width="2.5"/>'
+      +zoom(80,44,'#fbbf24')+lbl(60,112,'ZOOM ENCOLURE','#4ade80')
+    )},
+    {label:'Ourlet + bas',tip:'Etat du bas de la robe',svg:svgWrap(
+      '<path d="M40 10 L80 10 L95 90 L25 90 Z" fill="#1e293b" stroke="rgba(255,255,255,.1)" stroke-width="1"/>'
+      +'<path d="M25 90 Q60 105 95 90" fill="none" stroke="#fb923c" stroke-width="2.5"/>'
+      +zoom(60,102,'#fbbf24')+lbl(60,122,'OURLET EN GROS PLAN','#fb923c')
+    )},
+    {label:'\u00c9tiquette',tip:'Taille + mati\u00e8re',svg:svgWrap(
+      '<rect x="25" y="25" width="70" height="85" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>'
+      +'<rect x="35" y="38" width="50" height="38" rx="3" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>'
+      +'<text x="60" y="55" text-anchor="middle" fill="#a78bfa" font-size="9" font-family="sans-serif" font-weight="bold">S / 36</text>'
+      +'<text x="60" y="68" text-anchor="middle" fill="rgba(255,255,255,.4)" font-size="6.5" font-family="sans-serif">100% VISCOSE</text>'
+      +lbl(60,112,'TAILLE + MATI\u00c8RE','#a78bfa')
+    )},
+    {label:'D\u00e9fauts',tip:'Toujours montrer',svg:svgWrap(
+      '<path d="M44 18 Q60 12 76 18 L80 35 L95 115 L25 115 L40 35 Z" fill="#1e293b" stroke="rgba(255,255,255,.1)" stroke-width="1"/>'
+      +'<circle cx="68" cy="65" r="6" fill="#7f1d1d" stroke="#f87171" stroke-width="2"/>'
+      +'<text x="68" y="68" text-anchor="middle" fill="#f87171" font-size="7">!</text>'
+      +'<circle cx="68" cy="65" r="14" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="3,2"/>'
+      +zoom(80,62,'#fbbf24')+lbl(60,112,'ZOOMER LE D\u00c9FAUT','#f87171')
+    )},
+  ],
+  sneakers:[
+    {label:'C\u00f4t\u00e9 droit',tip:'Profil droit, fond blanc',svg:svgWrap(
+      '<path d="M15 80 Q30 50 55 45 Q80 42 100 55 L105 75 Q85 85 60 85 Q35 88 15 80Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<path d="M15 80 Q60 90 105 75 L105 85 Q60 98 15 88Z" fill="#0f172a" stroke="#60a5fa" stroke-width="1.5"/>'
+      +'<circle cx="60" cy="15" r="6" fill="none" stroke="#94a3b8" stroke-width="1.5"/>'
+      +lbl(60,110,'PROFIL DROIT','#60a5fa')
+    )},
+    {label:'C\u00f4t\u00e9 gauche',tip:'Profil gauche',svg:svgWrap(
+      '<path d="M105 80 Q90 50 65 45 Q40 42 20 55 L15 75 Q35 85 60 85 Q85 88 105 80Z" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<path d="M105 80 Q60 90 15 75 L15 85 Q60 98 105 88Z" fill="#0f172a" stroke="#c084fc" stroke-width="1.5"/>'
+      +lbl(60,110,'PROFIL GAUCHE','#c084fc')
+    )},
+    {label:'Dessus',tip:'Lacets et mati\u00e8re visible',svg:svgWrap(
+      '<ellipse cx="60" cy="70" rx="48" ry="28" fill="#1e3a5f" stroke="#4ade80" stroke-width="2"/>'
+      +'<ellipse cx="60" cy="70" rx="30" ry="18" fill="#1a2535" stroke="#4ade80" stroke-width="1" stroke-dasharray="2,2"/>'
+      +'<line x1="45" y1="58" x2="55" y2="65" stroke="#4ade80" stroke-width="1.5"/>'
+      +'<line x1="55" y1="65" x2="45" y2="72" stroke="#4ade80" stroke-width="1.5"/>'
+      +'<line x1="65" y1="58" x2="75" y2="65" stroke="#4ade80" stroke-width="1.5"/>'
+      +'<line x1="75" y1="65" x2="65" y2="72" stroke="#4ade80" stroke-width="1.5"/>'
+      +lbl(60,110,'DESSUS + LACETS','#4ade80')
+    )},
+    {label:'Semelle',tip:'Etat de la semelle',svg:svgWrap(
+      '<path d="M20 45 Q60 30 100 45 L105 95 Q60 112 15 95Z" fill="#1e293b" stroke="#fb923c" stroke-width="2"/>'
+      +'<line x1="20" y1="55" x2="100" y2="55" stroke="#fb923c" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.5"/>'
+      +'<line x1="20" y1="65" x2="100" y2="65" stroke="#fb923c" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.5"/>'
+      +'<line x1="20" y1="75" x2="100" y2="75" stroke="#fb923c" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.5"/>'
+      +'<line x1="20" y1="85" x2="100" y2="85" stroke="#fb923c" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.5"/>'
+      +lbl(60,118,'SEMELLE + USURE','#fb923c')
+    )},
+    {label:'Taille',tip:'EU/US/UK tous visibles',svg:svgWrap(
+      '<rect x="20" y="22" width="80" height="90" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>'
+      +'<rect x="30" y="35" width="60" height="50" rx="3" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>'
+      +'<text x="60" y="58" text-anchor="middle" fill="#a78bfa" font-size="14" font-family="sans-serif" font-weight="bold">42</text>'
+      +'<text x="60" y="72" text-anchor="middle" fill="rgba(255,255,255,.45)" font-size="6.5" font-family="sans-serif">EU 42 / US 9 / UK 8</text>'
+      +lbl(60,112,'TAILLE EU/US/UK','#a78bfa')
+    )},
+    {label:'D\u00e9fauts',tip:'Usure, rayures, taches',svg:svgWrap(
+      '<path d="M15 80 Q30 50 55 45 Q80 42 100 55 L105 75 Q85 85 60 85 Q35 88 15 80Z" fill="#1e293b" stroke="rgba(255,255,255,.1)" stroke-width="1"/>'
+      +'<path d="M70 55 L80 65" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>'
+      +'<circle cx="75" cy="60" r="10" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="2,2"/>'
+      +zoom(78,58,'#fbbf24')+lbl(60,110,'D\u00c9FAUTS EN GROS PLAN','#f87171')
+    )},
+  ],
+  sac:[
+    {label:'Face',tip:'Face compl\u00e8te, fond blanc',svg:svgWrap(
+      '<rect x="22" y="42" width="76" height="75" rx="8" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<path d="M38 42 Q38 25 60 25 Q82 25 82 42" fill="none" stroke="#60a5fa" stroke-width="2.5"/>'
+      +'<rect x="44" y="54" width="32" height="20" rx="3" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="2,2" opacity="0.7"/>'
+      +'<text x="60" y="95" text-anchor="middle" fill="#60a5fa" font-size="8" font-family="sans-serif" font-weight="bold">FACE</text>'
+      +'<circle cx="60" cy="16" r="6" fill="none" stroke="#94a3b8" stroke-width="1.5"/>'
+    )},
+    {label:'Dos + poches',tip:'Poches et bretelles visibles',svg:svgWrap(
+      '<rect x="22" y="42" width="76" height="75" rx="8" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<path d="M38 42 Q38 25 60 25 Q82 25 82 42" fill="none" stroke="#c084fc" stroke-width="2.5"/>'
+      +'<rect x="30" y="58" width="60" height="32" rx="4" fill="rgba(192,132,252,.1)" stroke="#c084fc" stroke-width="1.5"/>'
+      +'<text x="60" y="78" text-anchor="middle" fill="#c084fc" font-size="7" font-family="sans-serif">POCHE DOS</text>'
+      +lbl(60,115,'DOS + POCHES','#c084fc')
+    )},
+    {label:'Int\u00e9rieur',tip:'Montrer int\u00e9rieur et \u00e9tat',svg:svgWrap(
+      '<path d="M15 30 Q60 10 105 30 L100 110 Q60 120 20 110Z" fill="#1a1a2e" stroke="#4ade80" stroke-width="2"/>'
+      +'<rect x="28" y="45" width="64" height="52" rx="5" fill="#0f172a" stroke="#4ade80" stroke-width="1.5"/>'
+      +'<rect x="35" y="55" width="50" height="22" rx="3" fill="rgba(74,222,128,.08)" stroke="#4ade80" stroke-width="1" stroke-dasharray="2,2"/>'
+      +'<text x="60" y="70" text-anchor="middle" fill="#4ade80" font-size="7" font-family="sans-serif">POCHE INT.</text>'
+      +lbl(60,112,'INT\u00c9RIEUR + POCHES','#4ade80')
+    )},
+    {label:'Fermeture',tip:'Etat du zip ou bouton',svg:svgWrap(
+      '<rect x="18" y="35" width="84" height="78" rx="8" fill="#1e293b" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<rect x="25" y="30" width="70" height="16" rx="4" fill="#0f172a" stroke="#fb923c" stroke-width="2"/>'
+      +'<rect x="52" y="26" width="16" height="22" rx="3" fill="#fb923c" opacity="0.6"/>'
+      +'<line x1="25" y1="38" x2="52" y2="38" stroke="#fb923c" stroke-width="1.5"/>'
+      +'<line x1="68" y1="38" x2="95" y2="38" stroke="#fb923c" stroke-width="1.5"/>'
+      +lbl(60,115,'\u00c9TAT FERMETURE','#fb923c')
+    )},
+    {label:'\u00c9tiquette',tip:'Marque + serial number',svg:svgWrap(
+      '<rect x="20" y="20" width="80" height="95" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>'
+      +'<rect x="30" y="32" width="60" height="55" rx="3" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>'
+      +'<text x="60" y="52" text-anchor="middle" fill="#a78bfa" font-size="9" font-family="sans-serif" font-weight="bold">MARQUE</text>'
+      +'<line x1="35" y1="60" x2="85" y2="60" stroke="rgba(167,139,250,.4)" stroke-width="1"/>'
+      +'<text x="60" y="72" text-anchor="middle" fill="rgba(255,255,255,.3)" font-size="5.5" font-family="sans-serif">SN: XXXX-XXXX</text>'
+      +lbl(60,112,'MARQUE + SERIAL','#a78bfa')
+    )},
+  ],
+  casquette:[
+    {label:'Face + visi\u00e8re',tip:'Visi\u00e8re bien visible',svg:svgWrap(
+      '<path d="M25 65 Q60 35 95 65 L95 88 Q60 100 25 88Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<path d="M15 82 Q60 110 105 82 L105 90 Q60 118 15 90Z" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>'
+      +lbl(60,115,'VISI\u00c8RE VISIBLE','#60a5fa')
+    )},
+    {label:'Zoom logo',tip:'Logo net et lisible',svg:svgWrap(
+      '<path d="M20 68 Q60 38 100 68 L100 90 Q60 102 20 90Z" fill="#1e293b" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<circle cx="60" cy="62" r="16" fill="rgba(251,191,36,.1)" stroke="#fbbf24" stroke-width="2"/>'
+      +'<text x="60" y="67" text-anchor="middle" fill="#fbbf24" font-size="9" font-family="sans-serif" font-weight="bold">LOGO</text>'
+      +zoom(85,50,'#fbbf24')+lbl(60,115,'LOGO EN GROS PLAN','#fbbf24')
+    )},
+    {label:'Profil',tip:'Hauteur et forme visibles',svg:svgWrap(
+      '<path d="M20 75 Q35 40 70 35 Q95 33 105 55 L105 78 Q70 88 20 85Z" fill="#1e3a5f" stroke="#4ade80" stroke-width="2"/>'
+      +'<path d="M10 82 Q60 100 105 78 L108 88 Q60 108 8 90Z" fill="#0f172a" stroke="#4ade80" stroke-width="2"/>'
+      +lbl(60,118,'PROFIL + HAUTEUR','#4ade80')
+    )},
+    {label:'Int\u00e9rieur + taille',tip:'Taille et \u00e9tat int\u00e9rieur',svg:svgWrap(
+      '<ellipse cx="60" cy="65" rx="48" ry="32" fill="#1a1a2e" stroke="#fb923c" stroke-width="2"/>'
+      +'<ellipse cx="60" cy="65" rx="35" ry="22" fill="#0f172a" stroke="#fb923c" stroke-width="1.5"/>'
+      +'<rect x="38" y="55" width="44" height="20" rx="3" fill="rgba(251,146,60,.1)" stroke="#fb923c" stroke-width="1.5"/>'
+      +'<text x="60" y="68" text-anchor="middle" fill="#fb923c" font-size="7" font-family="sans-serif" font-weight="bold">S/M - 56cm</text>'
+      +lbl(60,110,'TAILLE INT\u00c9RIEURE','#fb923c')
+    )},
+  ],
+  short:[
+    {label:'Face',tip:'A plat, fond blanc',svg:svgWrap(
+      '<path d="M22 22 L98 22 L95 65 L65 65 L60 72 L55 65 L25 65 Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<rect x="25" y="65" width="35" height="48" rx="3" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<rect x="60" y="65" width="35" height="48" rx="3" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +lbl(60,122,'FACE COMPL\u00c8TE','#60a5fa')
+    )},
+    {label:'Dos + poches',tip:'Poches arri\u00e8re visibles',svg:svgWrap(
+      '<path d="M22 22 L98 22 L95 65 L65 65 L60 72 L55 65 L25 65 Z" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<rect x="25" y="65" width="35" height="48" rx="3" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<rect x="60" y="65" width="35" height="48" rx="3" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<rect x="28" y="30" width="25" height="22" rx="2" fill="none" stroke="#c084fc" stroke-width="1.5"/>'
+      +'<rect x="67" y="30" width="25" height="22" rx="2" fill="none" stroke="#c084fc" stroke-width="1.5"/>'
+      +lbl(60,122,'DOS + POCHES','#c084fc')
+    )},
+    {label:'\u00c9tiquette',tip:'Taille et mati\u00e8re',svg:svgWrap(
+      '<rect x="25" y="25" width="70" height="85" rx="6" fill="#1e293b" stroke="#4ade80" stroke-width="2"/>'
+      +'<rect x="35" y="38" width="50" height="38" rx="3" fill="#0f172a" stroke="#4ade80" stroke-width="1.5"/>'
+      +'<text x="60" y="55" text-anchor="middle" fill="#4ade80" font-size="11" font-family="sans-serif" font-weight="bold">M</text>'
+      +'<text x="60" y="68" text-anchor="middle" fill="rgba(255,255,255,.4)" font-size="6.5" font-family="sans-serif">100% NYLON</text>'
+      +lbl(60,112,'TAILLE + MATI\u00c8RE','#4ade80')
+    )},
+    {label:'D\u00e9fauts',tip:'Taches, accrocs, usure',svg:svgWrap(
+      '<path d="M22 22 L98 22 L95 65 L65 65 L60 72 L55 65 L25 65 Z" fill="#1e293b" stroke="rgba(255,255,255,.1)" stroke-width="1"/>'
+      +'<rect x="25" y="65" width="35" height="48" rx="3" fill="#1e293b" stroke="rgba(255,255,255,.1)" stroke-width="1"/>'
+      +'<rect x="60" y="65" width="35" height="48" rx="3" fill="#1e293b" stroke="rgba(255,255,255,.1)" stroke-width="1"/>'
+      +'<circle cx="55" cy="42" r="5" fill="#7f1d1d" stroke="#f87171" stroke-width="2"/>'
+      +'<circle cx="55" cy="42" r="12" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="3,2"/>'
+      +zoom(70,40,'#fbbf24')+lbl(60,112,'ZOOMER LE D\u00c9FAUT','#f87171')
+    )},
+  ],
+  jogging:[
+    {label:'Face',tip:'A plat, taille en haut',svg:svgWrap(
+      '<path d="M28 18 L92 18 L90 62 L65 62 L60 70 L55 62 L30 62 Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<rect x="30" y="62" width="30" height="55" rx="3" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<rect x="60" y="62" width="30" height="55" rx="3" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<line x1="53" y1="18" x2="53" y2="28" stroke="#60a5fa" stroke-width="1.5"/>'
+      +'<line x1="67" y1="18" x2="67" y2="28" stroke="#60a5fa" stroke-width="1.5"/>'
+      +lbl(60,122,'CORDON VISIBLE','#60a5fa')
+    )},
+    {label:'Dos',tip:'Vue compl\u00e8te de dos',svg:svgWrap(
+      '<path d="M28 18 L92 18 L90 62 L65 62 L60 70 L55 62 L30 62 Z" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<rect x="30" y="62" width="30" height="55" rx="3" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<rect x="60" y="62" width="30" height="55" rx="3" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +lbl(60,45,'DOS','#c084fc')
+    )},
+    {label:'\u00c9lastique + cordon',tip:'Etat \u00e9lastique et cordon',svg:svgWrap(
+      '<rect x="18" y="28" width="84" height="78" rx="6" fill="#1e293b" stroke="#4ade80" stroke-width="2"/>'
+      +'<rect x="25" y="38" width="70" height="20" rx="3" fill="#0f172a" stroke="#4ade80" stroke-width="1.5"/>'
+      +'<line x1="50" y1="38" x2="50" y2="28" stroke="#4ade80" stroke-width="1.5"/>'
+      +'<line x1="70" y1="38" x2="70" y2="28" stroke="#4ade80" stroke-width="1.5"/>'
+      +'<rect x="48" y="22" width="24" height="12" rx="3" fill="#4ade80" opacity="0.3"/>'
+      +'<text x="60" y="31" text-anchor="middle" fill="#4ade80" font-size="6" font-family="sans-serif">CORDON</text>'
+      +lbl(60,112,'\u00c9LASTIQUE + CORDON','#4ade80')
+    )},
+    {label:'Bas des jambes',tip:'Elastique chevilles visible',svg:svgWrap(
+      '<rect x="18" y="8" width="36" height="90" rx="4" fill="#1e3a5f" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<rect x="66" y="8" width="36" height="90" rx="4" fill="#1e3a5f" stroke="rgba(255,255,255,.15)" stroke-width="1"/>'
+      +'<rect x="18" y="88" width="36" height="14" rx="3" fill="#0f172a" stroke="#fb923c" stroke-width="2"/>'
+      +'<rect x="66" y="88" width="36" height="14" rx="3" fill="#0f172a" stroke="#fb923c" stroke-width="2"/>'
+      +zoom(60,105,'#fbbf24')+lbl(60,122,'\u00c9LASTIQUE BAS','#fb923c')
+    )},
+    {label:'\u00c9tiquette',tip:'Taille et composition',svg:svgWrap(
+      '<rect x="22" y="22" width="76" height="88" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>'
+      +'<rect x="32" y="35" width="56" height="44" rx="3" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>'
+      +'<text x="60" y="54" text-anchor="middle" fill="#a78bfa" font-size="11" font-family="sans-serif" font-weight="bold">L</text>'
+      +'<text x="60" y="68" text-anchor="middle" fill="rgba(255,255,255,.4)" font-size="6" font-family="sans-serif">80% COTON 20% POLY</text>'
+      +lbl(60,112,'TAILLE + COMPOSITION','#a78bfa')
+    )},
+  ],
+  doudoune:[
+    {label:'Face ferm\u00e9e',tip:'Matelassage bien visible',svg:svgWrap(
+      '<path d="M35 42 Q60 25 85 42 L95 58 L82 62 L82 115 L38 115 L38 62 L25 58Z" fill="#1e3a5f" stroke="#60a5fa" stroke-width="2"/>'
+      +'<line x1="38" y1="70" x2="82" y2="70" stroke="#60a5fa" stroke-width="1" stroke-dasharray="1,3"/>'
+      +'<line x1="38" y1="82" x2="82" y2="82" stroke="#60a5fa" stroke-width="1" stroke-dasharray="1,3"/>'
+      +'<line x1="38" y1="94" x2="82" y2="94" stroke="#60a5fa" stroke-width="1" stroke-dasharray="1,3"/>'
+      +'<line x1="60" y1="45" x2="60" y2="115" stroke="#60a5fa" stroke-width="1.5"/>'
+      +lbl(60,122,'MATELASSAGE VISIBLE','#60a5fa')
+    )},
+    {label:'Dos',tip:'Vue dos compl\u00e8te',svg:svgWrap(
+      '<path d="M35 42 Q60 25 85 42 L95 58 L82 62 L82 115 L38 115 L38 62 L25 58Z" fill="#2d1b4e" stroke="#c084fc" stroke-width="2"/>'
+      +'<line x1="38" y1="72" x2="82" y2="72" stroke="#c084fc" stroke-width="1" stroke-dasharray="1,3"/>'
+      +'<line x1="38" y1="84" x2="82" y2="84" stroke="#c084fc" stroke-width="1" stroke-dasharray="1,3"/>'
+      +lbl(60,90,'DOS','#c084fc')
+    )},
+    {label:'Capuche',tip:'Capuche et fourrure si pr\u00e9sente',svg:svgWrap(
+      '<path d="M28 70 Q60 25 92 70 L92 100 L28 100Z" fill="#1e3a5f" stroke="#4ade80" stroke-width="2"/>'
+      +'<path d="M32 68 Q60 30 88 68" fill="none" stroke="#4ade80" stroke-width="2"/>'
+      +'<path d="M28 68 Q60 42 92 68" fill="none" stroke="rgba(74,222,128,.3)" stroke-width="4" stroke-dasharray="3,3"/>'
+      +lbl(60,88,'CAPUCHE','#4ade80')+lbl(60,112,'CAPUCHE + FOURRURE','#4ade80')
+    )},
+    {label:'\u00c9tiquette',tip:'Marque + rembourrage',svg:svgWrap(
+      '<rect x="18" y="20" width="84" height="92" rx="6" fill="#1e293b" stroke="#fb923c" stroke-width="2"/>'
+      +'<rect x="28" y="33" width="64" height="55" rx="3" fill="#0f172a" stroke="#fb923c" stroke-width="1.5"/>'
+      +'<text x="60" y="52" text-anchor="middle" fill="#fb923c" font-size="8" font-family="sans-serif" font-weight="bold">MARQUE</text>'
+      +'<text x="60" y="65" text-anchor="middle" fill="rgba(255,255,255,.4)" font-size="6" font-family="sans-serif">90% DUVET</text>'
+      +'<text x="60" y="75" text-anchor="middle" fill="rgba(255,255,255,.4)" font-size="6" font-family="sans-serif">10% PLUMES</text>'
+      +lbl(60,112,'MARQUE + REMBOURRAGE','#fb923c')
+    )},
+    {label:'D\u00e9fauts',tip:'D\u00e9chirures, plumes qui ressortent',svg:svgWrap(
+      '<path d="M35 42 Q60 25 85 42 L95 58 L82 62 L82 115 L38 115 L38 62 L25 58Z" fill="#1e293b" stroke="rgba(255,255,255,.1)" stroke-width="1"/>'
+      +'<path d="M55 72 L62 68 M62 68 L58 62 M62 68 L66 62 M62 68 L68 72" stroke="#f87171" stroke-width="1.5" stroke-linecap="round"/>'
+      +'<circle cx="62" cy="70" r="12" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="3,2"/>'
+      +zoom(65,68,'#fbbf24')+lbl(60,112,'PLUMES QUI RESSORTENT','#f87171')
+    )},
+  ],
+};
+
+  const sel=state.conseilsSelected;
+  const buttons=vetements.map(function(v){
+    return '<button onclick="selectConseils(\''+v.id+'\')" style="display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 8px;border-radius:16px;border:1.5px solid '+(sel===v.id?'var(--gold)':'rgba(255,255,255,.1)')+';background:'+(sel===v.id?'rgba(201,168,76,.15)':'rgba(255,255,255,.04)')+';cursor:pointer;flex:1;min-width:68px;max-width:90px">'
+      +'<span style="font-size:22px">'+v.icon+'</span>'
+      +'<span style="font-size:9px;font-weight:700;color:'+(sel===v.id?'var(--gold)':'rgba(255,255,255,.45)')+';font-family:\'Syne\',sans-serif;text-align:center;line-height:1.2">'+v.label+'</span>'
+      +'</button>';
+  }).join('');
+
+  var detail='';
+  if(sel&&photos[sel]){
+    var ps=photos[sel];
+    var vet=vetements.find(function(v){return v.id===sel;});
+    var grid=ps.map(function(p,i){
+      return '<div class="glass" style="padding:12px">'
+        +'<div style="background:rgba(0,0,0,.35);border-radius:12px;overflow:hidden;margin-bottom:10px;width:100%;aspect-ratio:1 / 1">'
+        +p.svg
+        +'</div>'
+        +'<p style="font-family:\'Syne\',sans-serif;font-weight:800;font-size:12px;color:#fff;margin-bottom:3px">Photo '+(i+1)+' \u2014 '+p.label+'</p>'
+        +'<p style="font-size:10px;color:rgba(255,255,255,.45)">'+p.tip+'</p>'
+        +'</div>';
+    }).join('');
+    detail='<div style="margin-top:14px">'
+      +'<div style="display:flex;align-items:center;gap:8px;margin-bottom:10px">'
+      +'<div style="width:4px;height:20px;background:var(--gold);border-radius:2px"></div>'
+      +'<p style="font-family:\'Syne\',sans-serif;font-weight:800;font-size:14px;color:#fff">'+vet.label+' \u2014 '+ps.length+' photos \u00e0 prendre</p>'
+      +'</div>'
+      +'<div style="display:flex;gap:5px;font-size:9px;margin-bottom:12px">'
+      +'<span style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:50px;padding:3px 10px;color:rgba(255,255,255,.5)">&#128247; coins blancs = viseur</span>'
+      +'<span style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:50px;padding:3px 10px;color:rgba(251,191,36,.6)">&#128269; = zoom</span>'
+      +'</div>'
+      +'<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">'+grid+'</div>'
+      +'</div>';
+  }
+
+  return '<h1 class="page-title">&#128247; Conseils Photos</h1>'
+    +'<div class="glass" style="padding:14px;margin-bottom:14px;background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.25)">'
+    +'<p style="font-size:13px;color:rgba(255,255,255,.75);line-height:1.6">&#127775; Choisis ton type de v\u00eatement pour voir exactement quelles photos prendre.</p>'
+    +'</div>'
+    +'<div style="display:flex;flex-wrap:wrap;gap:7px;margin-bottom:8px">'+buttons+'</div>'
+    +detail;
+}
+
+
+function render(){
+  const c=document.getElementById('content');
+  switch(state.activeTab){
+    case 'dashboard': c.innerHTML=renderDashboard(); setTimeout(runCounters,60); break;
+    case 'stock':     c.innerHTML=renderStock(); break;
+    case 'purchases': c.innerHTML=renderPurchases(); break;
+    case 'sales':     c.innerHTML=renderSales(); break;
+    case 'stats':     c.innerHTML=renderStats(); break;
+    case 'rapports':  c.innerHTML=renderReports(); break;
+    case 'calcul':    c.innerHTML=renderCalcul(); break;
+    case 'objectifs': c.innerHTML=renderObjectifs(); break;
+    case 'notes':     c.innerHTML=renderNotes(); break;
+    case 'conseils':  c.innerHTML=renderConseils(); break;
+    default: c.innerHTML=renderDashboard(); setTimeout(runCounters,60);
+  }
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  const nb=document.getElementById('nav-'+state.activeTab);if(nb)nb.classList.add('active');
+}
+
+// Sauvegarde automatique quand on quitte l'app
+window.addEventListener('pagehide', function(){ saveState(); });
+window.addEventListener('visibilitychange', function(){ if(document.visibilityState==='hidden') saveState(); });
+
+initParticles();
+render();
+</script>
+</body>
+</html>
